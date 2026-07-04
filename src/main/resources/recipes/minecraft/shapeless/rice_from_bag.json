@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "farmersdelight:rice",
+  "amount": 9,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice_bag",
+      "amount": 1
+    }
+  ]
+}

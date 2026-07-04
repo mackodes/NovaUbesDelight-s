@@ -1,0 +1,18 @@
+{
+  "category": "misc",
+  "result": "farmersdelight:sweet_berry_cheesecake",
+  "amount": 1,
+  "shape": [
+    "sss",
+    "sss",
+    "mOm"
+  ],
+  "ingredients": {
+    "O": "farmersdelight:pie_crust",
+    "m": [
+      "minecraft:milk_bucket",
+      "farmersdelight:milk_bottle"
+    ],
+    "s": "minecraft:sweet_berries"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": "farmersdelight:rice_bale",
+  "amount": 1,
+  "shape": [
+    "###",
+    "###",
+    "###"
+  ],
+  "ingredients": {
+    "#": "farmersdelight:rice_panicle"
+  }
+}

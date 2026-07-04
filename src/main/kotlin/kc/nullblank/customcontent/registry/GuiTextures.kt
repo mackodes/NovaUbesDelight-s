@@ -1,0 +1,19 @@
+package kc.nullblank.farmersdelight.registry
+
+import kc.nullblank.farmersdelight.NovaFarmersDelight.guiTexture
+import xyz.xenondevs.nova.initialize.Init
+import xyz.xenondevs.nova.initialize.InitStage
+
+@Suppress("unused")
+@Init(stage = InitStage.PRE_PACK)
+object GuiTextures {
+    val COOKING_POT = guiTexture("cooking_pot") {
+        path("gui/cooking_pot")
+    }
+    val COOKING_POT_RECIPE = guiTexture("cooking_pot_recipe") {
+        path("gui/recipe/cooking_pot")
+    }
+    val CUTTING_BOARD_RECIPE = guiTexture("cutting_board_recipe") {
+        path("gui/recipe/cutting_board")
+    }
+}

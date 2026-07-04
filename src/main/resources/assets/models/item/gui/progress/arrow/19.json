@@ -1,0 +1,6 @@
+{
+  "parent": "farmersdelight:item/gui22px",
+  "textures": {
+    "layer0": "farmersdelight:item/gui/progress/arrow/19"
+  }
+}

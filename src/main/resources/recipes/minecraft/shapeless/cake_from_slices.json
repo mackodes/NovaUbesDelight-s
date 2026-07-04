@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "minecraft:cake",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "farmersdelight:cake_slice",
+      "amount": 7
+    }
+  ]
+}

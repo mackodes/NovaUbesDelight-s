@@ -1,0 +1,15 @@
+{
+  "category": "misc",
+  "result": "minecraft:book",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:paper",
+      "amount": 3
+    },
+    {
+      "item": "farmersdelight:canvas",
+      "amount": 1
+    }
+  ]
+}
