@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "amount": 1
+    },
+    {
+      "item": [
+        "minecraft:chicken",
+        "nullblank-kccustom:chicken_cuts",
+        "minecraft:mutton",
+        "nullblank-kccustom:mutton_chops",
+        "minecraft:rabbit"
+      ],
+      "amount": 1
+    },
+    {
+      "item": "nullblank-kccustom:rice",
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:dog_food"
+}

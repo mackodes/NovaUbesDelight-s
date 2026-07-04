@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.recipe.cuttingboard
+package kc.nullblank.customcontent.recipe.cuttingboard
 
-import kc.nullblank.farmersdelight.registry.Items
-import kc.nullblank.farmersdelight.util.isKnife
+import kc.nullblank.customcontent.registry.Items
+import kc.nullblank.customcontent.util.isKnife
 import org.bukkit.Material
 import org.bukkit.inventory.ItemStack
 import org.bukkit.inventory.RecipeChoice

@@ -1,0 +1,17 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_hanging_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:bamboo_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullblank-kccustom:tool_action",
+    "action": "axe_dig"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:bricks"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "minecraft:brick"
+    }
+  ],
+  "tool": {
+    "type": "nullblank-kccustom:tool_action",
+    "action": "pickaxe_dig"
+  }
+}

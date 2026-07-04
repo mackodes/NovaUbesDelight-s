@@ -1,13 +1,13 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
-import kc.nullblank.farmersdelight.block.CookingPotSupport
-import kc.nullblank.farmersdelight.registry.Tags
-import kc.nullblank.farmersdelight.util.isTag
+import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.block.CookingPotSupport
+import kc.nullblank.customcontent.registry.Tags
+import kc.nullblank.customcontent.util.isTag
 import org.bukkit.GameMode
 import org.bukkit.Material
 import org.bukkit.block.BlockFace
-import org.bukkit.block.data.type.Campfire
+import org.bukkit.block.data.Lightable
 import org.bukkit.inventory.ItemStack
 import xyz.xenondevs.nova.context.Context
 import xyz.xenondevs.nova.context.intention.DefaultContextIntentions
@@ -40,14 +40,14 @@ object CookingPotBehavior : BlockBehavior {
         
         
         private fun updateHeated(pos: BlockPos) : Boolean {
-        if (pos.below.block.isTag(Tags.HEAT_SOURCE) || pos.below.block.isTag(Tags.TRAY_HEAT_SOURCE)) {
-            if (pos.below.block.type == Material.CAMPFIRE || pos.below.block.type == Material.SOUL_CAMPFIRE) {
-                val campFire = pos.below.block.blockData as Campfire
-                return campFire.isLit
-            }
+        val blockBelow = pos.below.block
+        if (!blockBelow.isTag(Tags.HEAT_SOURCE) && !blockBelow.isTag(Tags.TRAY_HEAT_SOURCE))
+            return false
+        if (blockBelow.type == Material.SMOKER)
             return true
-        }
-        return false
+        
+        val blockData = blockBelow.blockData
+        return blockData !is Lightable || blockData.isLit
     }
     
     private fun updateSupport(pos: BlockPos, blockFace: BlockFace? = null) : CookingPotSupport{

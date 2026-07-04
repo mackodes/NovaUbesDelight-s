@@ -1,0 +1,16 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:wheat_dough"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullblank-kccustom:raw_pasta"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

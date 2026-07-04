@@ -1,0 +1,17 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:cake"
+    }
+  ],
+  "result": [
+    {
+      "count": 7,
+      "item": "nullblank-kccustom:cake_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

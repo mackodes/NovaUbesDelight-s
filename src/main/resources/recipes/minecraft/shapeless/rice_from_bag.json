@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:rice",
+  "result": "nullblank-kccustom:rice",
   "amount": 9,
   "ingredients": [
     {
-      "item": "farmersdelight:rice_bag",
+      "item": "nullblank-kccustom:rice_bag",
       "amount": 1
     }
   ]

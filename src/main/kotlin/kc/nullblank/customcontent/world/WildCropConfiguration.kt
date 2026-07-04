@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.world
+package kc.nullblank.customcontent.world
 
 import com.mojang.serialization.Codec
 import com.mojang.serialization.codecs.RecordCodecBuilder

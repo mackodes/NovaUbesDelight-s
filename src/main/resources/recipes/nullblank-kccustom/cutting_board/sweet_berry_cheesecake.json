@@ -1,0 +1,17 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:sweet_berry_cheesecake"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "nullblank-kccustom:sweet_berry_cheesecake_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.block.behavior.crop
+package kc.nullblank.customcontent.block.behavior.crop
 
-import kc.nullblank.farmersdelight.block.behavior.BerryBlock
-import kc.nullblank.farmersdelight.registry.Items
+import kc.nullblank.customcontent.block.behavior.BerryBlock
+import kc.nullblank.customcontent.registry.Items
 import org.bukkit.GameRule
 import org.bukkit.Material
 import org.bukkit.block.BlockFace

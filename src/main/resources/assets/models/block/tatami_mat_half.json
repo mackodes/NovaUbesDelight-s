@@ -1,9 +1,9 @@
 {
   "credit": "Made with Blockbench",
   "textures": {
-    "particle": "farmersdelight:block/tatami_mat_even",
-    "half": "farmersdelight:block/tatami_mat_half",
-    "side": "farmersdelight:block/tatami_mat_side"
+    "particle": "nullblank-kccustom:block/tatami_mat_even",
+    "half": "nullblank-kccustom:block/tatami_mat_half",
+    "side": "nullblank-kccustom:block/tatami_mat_side"
   },
   "elements": [
     {

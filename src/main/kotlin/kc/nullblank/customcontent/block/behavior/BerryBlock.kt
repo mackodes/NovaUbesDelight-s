@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
+import kc.nullblank.customcontent.block.BlockStateProperties
 import org.bukkit.GameMode
 import org.bukkit.Material
 import org.bukkit.SoundCategory

@@ -1,17 +1,17 @@
 {
   "category": "misc",
-  "result": "farmersdelight:mixed_salad",
+  "result": "nullblank-kccustom:mixed_salad",
   "amount": 1,
   "ingredients": [
     {
       "item": [
-        "farmersdelight:cabbage",
-        "farmersdelight:cabbage_leaf"
+        "nullblank-kccustom:cabbage",
+        "nullblank-kccustom:cabbage_leaf"
 	  ],
       "amount": 1
     },
     {
-      "item": "farmersdelight:tomato",
+      "item": "nullblank-kccustom:tomato",
       "amount": 1
     },
     {

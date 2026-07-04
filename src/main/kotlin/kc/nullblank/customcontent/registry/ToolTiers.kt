@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.registerToolTier
+import kc.nullblank.customcontent.KCCustomNovaAddon.registerToolTier
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
 

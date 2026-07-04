@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.registry.Blocks
-import kc.nullblank.farmersdelight.util.relative
+import kc.nullblank.customcontent.registry.Blocks
+import kc.nullblank.customcontent.util.relative
 import xyz.xenondevs.nova.context.Context
 import xyz.xenondevs.nova.context.intention.DefaultContextIntentions
 import xyz.xenondevs.nova.context.param.DefaultContextParamTypes

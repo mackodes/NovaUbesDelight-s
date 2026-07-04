@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.guiTexture
+import kc.nullblank.customcontent.KCCustomNovaAddon.guiTexture
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
 

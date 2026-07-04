@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:tomato",
+      "amount": 1
+    },
+    {
+      "item": "nullblank-kccustom:onion",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:beetroot",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:beetroot",
+		"minecraft:carrot",
+		"nullblank-kccustom:onion",
+		"minecraft:potato",
+		"nullblank-kccustom:tomato"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:ratatouille"
+}

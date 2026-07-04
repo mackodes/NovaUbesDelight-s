@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.util
+package kc.nullblank.customcontent.util
 
 import org.bukkit.Location
 import org.bukkit.Material

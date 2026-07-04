@@ -1,10 +1,10 @@
-package kc.nullblank.farmersdelight.recipe.cookingpot
+package kc.nullblank.customcontent.recipe.cookingpot
 
-import kc.nullblank.farmersdelight.registry.Blocks
-import kc.nullblank.farmersdelight.registry.GuiItems
-import kc.nullblank.farmersdelight.registry.GuiTextures
-import kc.nullblank.farmersdelight.registry.Items
-import kc.nullblank.farmersdelight.util.getCraftingRemainingItem
+import kc.nullblank.customcontent.registry.Blocks
+import kc.nullblank.customcontent.registry.GuiItems
+import kc.nullblank.customcontent.registry.GuiTextures
+import kc.nullblank.customcontent.registry.Items
+import kc.nullblank.customcontent.util.getCraftingRemainingItem
 import net.kyori.adventure.text.Component
 import org.bukkit.Material
 import org.bukkit.inventory.RecipeChoice

@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:roasted_mutton_chops",
+  "result": "nullblank-kccustom:roasted_mutton_chops",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:cooked_mutton_chops",
+      "item": "nullblank-kccustom:cooked_mutton_chops",
       "amount": 1
     },
     {
@@ -16,11 +16,11 @@
       "amount": 1
     },
     {
-      "item": "farmersdelight:cooked_rice",
+      "item": "nullblank-kccustom:cooked_rice",
       "amount": 1
     },
     {
-      "item": "farmersdelight:tomato",
+      "item": "nullblank-kccustom:tomato",
       "amount": 1
     }
   ]

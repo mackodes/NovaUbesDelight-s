@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
 import org.bukkit.Material
 
@@ -7,6 +7,7 @@ object Tags {
         Material.LAVA,
         Material.CAMPFIRE,
         Material.SOUL_CAMPFIRE,
+        Material.SMOKER,
         Material.FIRE,
         Material.SOUL_FIRE,
     )

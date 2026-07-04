@@ -1,5 +1,5 @@
-# Nova-Addon-Template
-Template for creating Nova addons
+# KC Custom content Nova addon
+Created for kupal community's custom content via the Nova framework.
 
-# Create your own Nova addon
-Visit [our documentation](https://xenondevs.xyz/docs/nova/addon/) for a guide on how to create Nova addons
+# Docs
+[Nova addon documentation](https://xenondevs.xyz/docs/nova/addon/)

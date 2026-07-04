@@ -1,0 +1,11 @@
+{
+  "time": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:rice",
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:cooked_rice"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:smoked_ham"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "minecraft:cooked_porkchop"
+    },
+    {
+      "item": "minecraft:bone"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

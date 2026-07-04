@@ -2,6 +2,6 @@
   "parent": "minecraft:block/crop",
   "render_type": "minecraft:cutout",
   "textures": {
-    "crop": "farmersdelight:block/onions_stage3"
+    "crop": "nullblank-kccustom:block/onions_stage3"
   }
 }

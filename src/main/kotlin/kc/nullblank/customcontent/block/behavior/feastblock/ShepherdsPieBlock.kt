@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.block.behavior.feastblock
+package kc.nullblank.customcontent.block.behavior.feastblock
 
-import kc.nullblank.farmersdelight.block.behavior.FeastBlock
-import kc.nullblank.farmersdelight.registry.Items
+import kc.nullblank.customcontent.block.behavior.FeastBlock
+import kc.nullblank.customcontent.registry.Items
 import org.bukkit.inventory.ItemStack
 import xyz.xenondevs.nova.world.block.state.NovaBlockState
 

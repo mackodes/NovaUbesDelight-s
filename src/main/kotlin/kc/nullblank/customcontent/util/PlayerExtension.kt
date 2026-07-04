@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.util
+package kc.nullblank.customcontent.util
 
 import org.bukkit.entity.Player
 import org.bukkit.inventory.ItemStack

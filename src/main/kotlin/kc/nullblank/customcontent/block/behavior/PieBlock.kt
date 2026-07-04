@@ -1,8 +1,8 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
-import kc.nullblank.farmersdelight.util.isKnife
-import kc.nullblank.farmersdelight.util.spawnItemEntity
+import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.util.isKnife
+import kc.nullblank.customcontent.util.spawnItemEntity
 import io.papermc.paper.datacomponent.DataComponentTypes
 import io.papermc.paper.datacomponent.item.consumable.ConsumeEffect
 import io.papermc.paper.registry.RegistryAccess

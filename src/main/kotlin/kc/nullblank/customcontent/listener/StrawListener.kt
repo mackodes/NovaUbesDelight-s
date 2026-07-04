@@ -1,10 +1,10 @@
-package kc.nullblank.farmersdelight.listener
+package kc.nullblank.customcontent.listener
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
-import kc.nullblank.farmersdelight.registry.Blocks
-import kc.nullblank.farmersdelight.registry.Items
-import kc.nullblank.farmersdelight.util.Logger
-import kc.nullblank.farmersdelight.util.isKnife
+import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.registry.Blocks
+import kc.nullblank.customcontent.registry.Items
+import kc.nullblank.customcontent.util.Logger
+import kc.nullblank.customcontent.util.isKnife
 import org.bukkit.Material
 import org.bukkit.block.data.Ageable
 import org.bukkit.event.EventHandler

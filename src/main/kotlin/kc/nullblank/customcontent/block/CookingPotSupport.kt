@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.block
+package kc.nullblank.customcontent.block
 
 enum class CookingPotSupport {
     NONE,

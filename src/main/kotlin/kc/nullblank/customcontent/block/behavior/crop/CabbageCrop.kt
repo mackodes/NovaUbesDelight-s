@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.block.behavior.crop
+package kc.nullblank.customcontent.block.behavior.crop
 
-import kc.nullblank.farmersdelight.block.behavior.CropBlock
-import kc.nullblank.farmersdelight.registry.Items
+import kc.nullblank.customcontent.block.behavior.CropBlock
+import kc.nullblank.customcontent.registry.Items
 import xyz.xenondevs.nova.world.item.NovaItem
 
 object CabbageCrop : CropBlock() {

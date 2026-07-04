@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.item
+import kc.nullblank.customcontent.KCCustomNovaAddon.item
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
 import xyz.xenondevs.nova.world.item.NovaItem
@@ -8,9 +8,9 @@ import xyz.xenondevs.nova.world.item.NovaItem
 @Suppress("unused")
 @Init(stage = InitStage.PRE_PACK)
 object GuiItems {
-    val COOKING_POT_HEATED = guiItem("cooking_pot_heated", "farmersdelight.container.cooking_pot.heated")
+    val COOKING_POT_HEATED = guiItem("cooking_pot_heated", "nullblank-kccustom.container.cooking_pot.heated")
     val COOKING_POT_NOT_HEATED = item("gui/opaque/cooking_pot_not_heat") {
-        localizedName("farmersdelight.container.cooking_pot.not_heated")
+        localizedName("nullblank-kccustom.container.cooking_pot.not_heated")
         hidden(true)
         modelDefinition {
             model = buildModel {

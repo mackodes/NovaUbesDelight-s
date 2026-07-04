@@ -1,9 +1,9 @@
 {
-  "parent": "farmersdelight:block/pie",
+  "parent": "nullblank-kccustom:block/pie",
   "textures": {
-    "particle": "farmersdelight:block/apple_pie_top",
-    "bottom": "farmersdelight:block/pie_bottom",
-    "side": "farmersdelight:block/pie_side",
-    "top": "farmersdelight:block/apple_pie_top"
+    "particle": "nullblank-kccustom:block/apple_pie_top",
+    "bottom": "nullblank-kccustom:block/pie_bottom",
+    "side": "nullblank-kccustom:block/pie_side",
+    "top": "nullblank-kccustom:block/apple_pie_top"
   }
 }

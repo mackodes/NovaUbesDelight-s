@@ -1,0 +1,17 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:kelp_roll"
+    }
+  ],
+  "result": [
+    {
+      "count": 3,
+      "item": "nullblank-kccustom:kelp_roll_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

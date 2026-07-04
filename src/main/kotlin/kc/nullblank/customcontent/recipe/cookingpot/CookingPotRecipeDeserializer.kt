@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.recipe.cookingpot
+package kc.nullblank.customcontent.recipe.cookingpot
 
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject

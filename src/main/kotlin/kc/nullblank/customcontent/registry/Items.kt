@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.item
-import kc.nullblank.farmersdelight.NovaFarmersDelight.registerItem
+import kc.nullblank.customcontent.KCCustomNovaAddon.item
+import kc.nullblank.customcontent.KCCustomNovaAddon.registerItem
 import io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation
 import io.papermc.paper.registry.keys.SoundEventKeys
 import net.kyori.adventure.text.Component
@@ -136,7 +136,7 @@ object Items {
     val CABBAGE = registerItem("cabbage", Consumable())
     val TOMATO = registerItem("tomato", Consumable())
     val ONION = item(Blocks.ONION_CROP, "onion") {
-        name(Component.translatable("item.farmersdelight.onion"))
+        name(Component.translatable("item.nullblank-kccustom.onion"))
         behaviors(Consumable())
         modelDefinition {
             model = buildModel {
@@ -146,7 +146,7 @@ object Items {
     }
     val RICE_PANICLE = registerItem("rice_panicle")
     val RICE = item(Blocks.RICE_CROP, "rice") {
-        name(Component.translatable("item.farmersdelight.rice"))
+        name(Component.translatable("item.nullblank-kccustom.rice"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/rice")
@@ -154,7 +154,7 @@ object Items {
         }
     }
     val CABBAGE_SEEDS = item(Blocks.CABBAGES_CROP, "cabbage_seeds") {
-        name(Component.translatable("item.farmersdelight.cabbage_seeds"))
+        name(Component.translatable("item.nullblank-kccustom.cabbage_seeds"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/cabbage_seeds")
@@ -162,7 +162,7 @@ object Items {
         }
     }
     val TOMATO_SEEDS = item(Blocks.TOMATOES_CROP, "tomato_seeds") {
-        name(Component.translatable("item.farmersdelight.tomato_seeds"))
+        name(Component.translatable("item.nullblank-kccustom.tomato_seeds"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/tomato_seeds")

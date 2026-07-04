@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:roast_chicken_block",
+  "result": "nullblank-kccustom:roast_chicken_block",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:onion",
+      "item": "nullblank-kccustom:onion",
       "amount": 1
     },
     {

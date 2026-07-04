@@ -1,12 +1,12 @@
 {
   "category": "misc",
-  "result": "farmersdelight:grilled_salmon",
+  "result": "nullblank-kccustom:grilled_salmon",
   "amount": 1,
   "ingredients": [
     {
       "item": [
         "minecraft:cooked_salmon",
-        "farmersdelight:cooked_salmon_slice"
+        "nullblank-kccustom:cooked_salmon_slice"
 	  ],
       "amount": 1
     },
@@ -20,13 +20,13 @@
     },
     {
       "item": [
-        "farmersdelight:cabbage",
-        "farmersdelight:cabbage_leaf"
+        "nullblank-kccustom:cabbage",
+        "nullblank-kccustom:cabbage_leaf"
 	  ],
       "amount": 1
     },
     {
-      "item": "farmersdelight:onion",
+      "item": "nullblank-kccustom:onion",
       "amount": 1
     }
   ]

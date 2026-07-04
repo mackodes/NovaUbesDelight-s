@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "farmersdelight:chicken_sandwich",
+  "result": "nullblank-kccustom:chicken_sandwich",
   "amount": 1,
   "ingredients": [
     {
@@ -10,14 +10,14 @@
     {
       "item": [
         "minecraft:cooked_chicken",
-        "farmersdelight:cooked_chicken_cuts"
+        "nullblank-kccustom:cooked_chicken_cuts"
 	  ],
       "amount": 1
     },
     {
       "item": [
-        "farmersdelight:cabbage",
-        "farmersdelight:cabbage_leaf"
+        "nullblank-kccustom:cabbage",
+        "nullblank-kccustom:cabbage_leaf"
 	  ],
       "amount": 1
     },

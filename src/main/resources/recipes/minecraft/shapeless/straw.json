@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:straw",
+  "result": "nullblank-kccustom:straw",
   "amount": 9,
   "ingredients": [
     {
-      "item": "farmersdelight:straw_bale",
+      "item": "nullblank-kccustom:straw_bale",
       "amount": 1
     }
   ]

@@ -1,12 +1,12 @@
 {
   "category": "misc",
-  "result": "farmersdelight:tomato_seeds",
+  "result": "nullblank-kccustom:tomato_seeds",
   "amount": 1,
   "ingredients": [
     {
       "items": [
-        "farmersdelight:tomato",
-        "farmersdelight:rotten_tomato"
+        "nullblank-kccustom:tomato",
+        "nullblank-kccustom:rotten_tomato"
       ],
       "amount": 1
     }

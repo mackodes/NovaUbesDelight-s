@@ -1,0 +1,19 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:rice_panicle"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullblank-kccustom:rice"
+    },
+    {
+      "item": "nullblank-kccustom:straw"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -2,10 +2,10 @@
   "credit": "Made with Blockbench",
   "ambientocclusion": false,
   "textures": {
-    "particle": "farmersdelight:block/skillet_top",
-    "side": "farmersdelight:block/skillet_side",
-    "top": "farmersdelight:block/skillet_top",
-    "bottom": "farmersdelight:block/skillet_bottom"
+    "particle": "nullblank-kccustom:block/skillet_top",
+    "side": "nullblank-kccustom:block/skillet_side",
+    "top": "nullblank-kccustom:block/skillet_top",
+    "bottom": "nullblank-kccustom:block/skillet_bottom"
   },
   "elements": [
     {

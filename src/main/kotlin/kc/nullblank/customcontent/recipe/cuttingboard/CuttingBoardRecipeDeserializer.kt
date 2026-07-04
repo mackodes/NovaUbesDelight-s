@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.recipe.cuttingboard
+package kc.nullblank.customcontent.recipe.cuttingboard
 
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject

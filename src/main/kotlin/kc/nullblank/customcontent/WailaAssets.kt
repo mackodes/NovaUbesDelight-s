@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight
+package kc.nullblank.customcontent
 
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage

@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "farmersdelight:mutton_wrap",
+  "result": "nullblank-kccustom:mutton_wrap",
   "amount": 1,
   "ingredients": [
     {
@@ -10,19 +10,19 @@
     {
       "item": [
         "minecraft:cooked_mutton",
-        "farmersdelight:cooked_mutton_chops"
+        "nullblank-kccustom:cooked_mutton_chops"
 	  ],
       "amount": 1
     },
     {
       "item": [
-        "farmersdelight:cabbage",
-        "farmersdelight:cabbage_leaf"
+        "nullblank-kccustom:cabbage",
+        "nullblank-kccustom:cabbage_leaf"
 	  ],
       "amount": 1
     },
     {
-      "item": "farmersdelight:onion",
+      "item": "nullblank-kccustom:onion",
       "amount": 1
     }
   ]

@@ -1,16 +1,16 @@
 {
   "textures": [
-    "farmersdelight:steam_0",
-    "farmersdelight:steam_1",
-    "farmersdelight:steam_2",
-    "farmersdelight:steam_3",
-    "farmersdelight:steam_4",
-    "farmersdelight:steam_5",
-    "farmersdelight:steam_6",
-    "farmersdelight:steam_7",
-    "farmersdelight:steam_8",
-    "farmersdelight:steam_9",
-    "farmersdelight:steam_10",
-    "farmersdelight:steam_11"
+    "nullblank-kccustom:steam_0",
+    "nullblank-kccustom:steam_1",
+    "nullblank-kccustom:steam_2",
+    "nullblank-kccustom:steam_3",
+    "nullblank-kccustom:steam_4",
+    "nullblank-kccustom:steam_5",
+    "nullblank-kccustom:steam_6",
+    "nullblank-kccustom:steam_7",
+    "nullblank-kccustom:steam_8",
+    "nullblank-kccustom:steam_9",
+    "nullblank-kccustom:steam_10",
+    "nullblank-kccustom:steam_11"
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:flint"
+    }
+  ],
+  "tool": {
+    "type": "nullblank-kccustom:tool_action",
+    "action": "shovel_dig"
+  }
+}

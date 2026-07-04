@@ -1,8 +1,8 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "farmersdelight:item/gui/cooking_pot_not_heated",
-		"particle": "farmersdelight:item/gui/cooking_pot_not_heated"
+		"0": "nullblank-kccustom:item/gui/cooking_pot_not_heated",
+		"particle": "nullblank-kccustom:item/gui/cooking_pot_not_heated"
 	},
 	"elements": [
 		{

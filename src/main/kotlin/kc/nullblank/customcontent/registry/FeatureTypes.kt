@@ -1,9 +1,9 @@
 @file:Suppress("unused")
 
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.feature
-import kc.nullblank.farmersdelight.world.feature.WildCropFeature
+import kc.nullblank.customcontent.KCCustomNovaAddon.feature
+import kc.nullblank.customcontent.world.feature.WildCropFeature
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
 import xyz.xenondevs.nova.world.generation.ExperimentalWorldGen

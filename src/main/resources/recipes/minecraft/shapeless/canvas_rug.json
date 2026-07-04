@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:canvas_rug",
+  "result": "nullblank-kccustom:canvas_rug",
   "amount": 2,
   "ingredients": [
     {
-      "item": "farmersdelight:canvas",
+      "item": "nullblank-kccustom:canvas",
       "amount": 1
     }
   ]

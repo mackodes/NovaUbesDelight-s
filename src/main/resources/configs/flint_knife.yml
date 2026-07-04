@@ -1,6 +1,6 @@
 # Tools Options
-tool_level: farmersdelight:flint
-tool_category: farmersdelight:knife
+tool_level: nullblank-kccustom:flint
+tool_category: nullblank-kccustom:knife
 break_speed: 1.5
 attack_damage: 2.5
 attack_speed: 2.0

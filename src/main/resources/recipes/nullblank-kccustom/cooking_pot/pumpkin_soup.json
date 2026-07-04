@@ -1,0 +1,32 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:pumpkin_slice",
+      "amount": 1
+    },
+    {
+      "item": [
+		"nullblank-kccustom:cabbage",
+		"nullblank-kccustom:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+      "minecraft:porkchop",
+      "nullblank-kccustom:bacon"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+      "minecraft:milk_bucket",
+      "nullblank-kccustom:milk_bottle"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:pumpkin_soup"
+}

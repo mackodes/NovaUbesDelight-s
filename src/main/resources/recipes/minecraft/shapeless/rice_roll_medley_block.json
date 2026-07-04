@@ -1,18 +1,18 @@
 {
   "category": "misc",
-  "result": "farmersdelight:rice_roll_medley_block",
+  "result": "nullblank-kccustom:rice_roll_medley_block",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:kelp_roll_slice",
+      "item": "nullblank-kccustom:kelp_roll_slice",
       "amount": 3
     },
     {
-      "item": "farmersdelight:salmon_roll",
+      "item": "nullblank-kccustom:salmon_roll",
       "amount": 3
     },
     {
-      "item": "farmersdelight:cod_roll",
+      "item": "nullblank-kccustom:cod_roll",
       "amount": 2
     },
     {

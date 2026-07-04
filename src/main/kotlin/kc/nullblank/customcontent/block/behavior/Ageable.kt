@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
+import kc.nullblank.customcontent.block.BlockStateProperties
 import xyz.xenondevs.nova.context.Context
 import xyz.xenondevs.nova.context.intention.DefaultContextIntentions.BlockPlace
 import xyz.xenondevs.nova.util.BlockUtils.updateBlockState

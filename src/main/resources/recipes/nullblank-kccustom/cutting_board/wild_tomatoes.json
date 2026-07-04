@@ -1,0 +1,24 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:wild_tomatoes"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullblank-kccustom:tomato_seeds"
+    },
+    {
+      "chance": 0.2,
+      "item": "nullblank-kccustom:tomato"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

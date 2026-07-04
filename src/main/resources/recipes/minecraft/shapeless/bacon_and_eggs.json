@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:bacon_and_eggs",
+  "result": "nullblank-kccustom:bacon_and_eggs",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:cooked_bacon",
+      "item": "nullblank-kccustom:cooked_bacon",
       "amount": 2
     },
     {
@@ -12,7 +12,7 @@
       "amount": 1
     },
     {
-      "item": "farmersdelight:fried_egg",
+      "item": "nullblank-kccustom:fried_egg",
       "amount": 2
     }
   ]

@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight
+package kc.nullblank.customcontent
 
-import kc.nullblank.farmersdelight.registry.ToolCategories.KNIFE
-import kc.nullblank.farmersdelight.registry.ToolTiers.FLINT
+import kc.nullblank.customcontent.registry.ToolCategories.KNIFE
+import kc.nullblank.customcontent.registry.ToolTiers.FLINT
 import net.kyori.adventure.key.Key
 import xyz.xenondevs.nova.ui.waila.info.WailaToolIconProvider
 import xyz.xenondevs.nova.world.item.tool.ToolCategory
@@ -17,6 +17,6 @@ object WailaToolIconProvider : WailaToolIconProvider {
             }
             else -> null
         } ?: return null
-        return Key.key("farmersdelight","item/$name")
+        return Key.key("nullblank-kccustom","item/$name")
     }
 }

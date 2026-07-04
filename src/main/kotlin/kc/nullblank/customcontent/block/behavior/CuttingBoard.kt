@@ -1,10 +1,10 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.recipe.cuttingboard.CuttingBoardRecipe
-import kc.nullblank.farmersdelight.registry.RecipeTypes
-import kc.nullblank.farmersdelight.registry.Sounds
-import kc.nullblank.farmersdelight.util.random
-import kc.nullblank.farmersdelight.util.safeGive
+import kc.nullblank.customcontent.recipe.cuttingboard.CuttingBoardRecipe
+import kc.nullblank.customcontent.registry.RecipeTypes
+import kc.nullblank.customcontent.registry.Sounds
+import kc.nullblank.customcontent.util.random
+import kc.nullblank.customcontent.util.safeGive
 import net.kyori.adventure.text.Component
 import org.bukkit.GameMode
 import org.bukkit.Location
@@ -76,12 +76,12 @@ object CuttingBoard : BlockBehavior {
             val fortuneLevel = tool.getEnchantmentLevel(Enchantment.FORTUNE)
             val recipes = getMatchingRecipes(input)
             if (recipes.isEmpty()) {
-                player.sendMessage(Component.translatable("farmersdelight.block.cutting_board.invalid_item"))
+                player.sendMessage(Component.translatable("nullblank-kccustom.block.cutting_board.invalid_item"))
                 return
             }
             val matchingRecipe = recipes.firstOrNull { it.tool.test(tool)}
             if (matchingRecipe == null) {
-                player.sendMessage(Component.translatable("farmersdelight.block.cutting_board.invalid_tool"))
+                player.sendMessage(Component.translatable("nullblank-kccustom.block.cutting_board.invalid_tool"))
                 return
             }
             

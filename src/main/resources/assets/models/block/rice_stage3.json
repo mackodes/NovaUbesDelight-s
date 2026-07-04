@@ -1,7 +1,7 @@
 {
-  "parent": "farmersdelight:block/crop_cross",
+  "parent": "nullblank-kccustom:block/crop_cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "farmersdelight:block/rice_stage3"
+    "cross": "nullblank-kccustom:block/rice_stage3"
   }
 }

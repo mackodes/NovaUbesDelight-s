@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "farmersdelight:cooked_mutton_chops",
+  "result": "nullblank-kccustom:cooked_mutton_chops",
   "experience": 0.35,
   "time": 600,
   "input": [
-    "farmersdelight:mutton_chops"
+    "nullblank-kccustom:mutton_chops"
   ]
 }

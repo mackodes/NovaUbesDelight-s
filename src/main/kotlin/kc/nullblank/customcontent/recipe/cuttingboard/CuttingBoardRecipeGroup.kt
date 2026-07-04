@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.recipe.cuttingboard
+package kc.nullblank.customcontent.recipe.cuttingboard
 
-import kc.nullblank.farmersdelight.registry.GuiTextures
-import kc.nullblank.farmersdelight.registry.Items
+import kc.nullblank.customcontent.registry.GuiTextures
+import kc.nullblank.customcontent.registry.Items
 import org.bukkit.Material
 import org.bukkit.inventory.ItemStack
 import xyz.xenondevs.commons.collections.mapToArray

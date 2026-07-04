@@ -1,15 +1,15 @@
-package kc.nullblank.farmersdelight.tileentity
+package kc.nullblank.customcontent.tileentity
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
-import kc.nullblank.farmersdelight.gui.ProgressArrowItem
-import kc.nullblank.farmersdelight.recipe.cookingpot.CookingPotRecipe
-import kc.nullblank.farmersdelight.registry.GuiItems
-import kc.nullblank.farmersdelight.registry.GuiTextures
-import kc.nullblank.farmersdelight.registry.RecipeTypes
-import kc.nullblank.farmersdelight.registry.Sounds
-import kc.nullblank.farmersdelight.util.getCraftingRemainingItem
-import kc.nullblank.farmersdelight.util.hasCraftingRemainingItem
-import kc.nullblank.farmersdelight.util.safeGive
+import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.gui.ProgressArrowItem
+import kc.nullblank.customcontent.recipe.cookingpot.CookingPotRecipe
+import kc.nullblank.customcontent.registry.GuiItems
+import kc.nullblank.customcontent.registry.GuiTextures
+import kc.nullblank.customcontent.registry.RecipeTypes
+import kc.nullblank.customcontent.registry.Sounds
+import kc.nullblank.customcontent.util.getCraftingRemainingItem
+import kc.nullblank.customcontent.util.hasCraftingRemainingItem
+import kc.nullblank.customcontent.util.safeGive
 import net.kyori.adventure.key.Key
 import net.kyori.adventure.text.Component
 import net.kyori.adventure.text.format.NamedTextColor
@@ -117,7 +117,7 @@ class CookingPot(
         
         val self = drop[0]
         if (mealStorageInventory.isEmpty) {
-            val lore = Component.translatable("farmersdelight.tooltip.cooking_pot.empty")
+            val lore = Component.translatable("nullblank-kccustom.tooltip.cooking_pot.empty")
                 .color(NamedTextColor.GRAY)
                 .decoration(TextDecoration.ITALIC, false)
             self.lore(listOf(lore))
@@ -125,12 +125,12 @@ class CookingPot(
         else {
             val storedStack = mealStorageInventory[0]!!
             val holdComponent = if (storedStack.amount != 1) {
-                Component.translatable("farmersdelight.tooltip.cooking_pot.many_servings",
+                Component.translatable("nullblank-kccustom.tooltip.cooking_pot.many_servings",
                     Component.text("${storedStack.amount}")
                 )
             }
             else {
-                Component.translatable("farmersdelight.tooltip.cooking_pot.single_serving")
+                Component.translatable("nullblank-kccustom.tooltip.cooking_pot.single_serving")
             }
             .color(NamedTextColor.GRAY)
             .decoration(TextDecoration.ITALIC, false)
@@ -261,7 +261,7 @@ class CookingPot(
         newStack.setItemMeta(meta)
         val container = mealContainerStack
         if (!container.isEmpty) {
-            val servedOnComponent = Component.translatable("farmersdelight.container.cooking_pot.served_on", Component.translatable(container.translationKey()))
+            val servedOnComponent = Component.translatable("nullblank-kccustom.container.cooking_pot.served_on", Component.translatable(container.translationKey()))
             val lore = servedOnComponent
                 .append(Component.text(" "))
                 .color(NamedTextColor.GRAY)
@@ -422,7 +422,7 @@ class CookingPot(
     @TileEntityMenuClass
     private inner class CookingPotMenu : GlobalTileEntityMenu(GuiTextures.COOKING_POT) {
         override fun getTitle(): Component {
-            return texture?.getTitle(Component.text("    ").append(Component.translatable("farmersdelight.container.cooking_pot"))) ?: Component.text("    ").append(block.name)
+            return texture?.getTitle(Component.text("    ").append(Component.translatable("nullblank-kccustom.container.cooking_pot"))) ?: Component.text("    ").append(block.name)
         }
         
         private inner class HeatedInfoItem : AbstractItem() {

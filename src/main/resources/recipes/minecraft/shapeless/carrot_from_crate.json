@@ -4,7 +4,7 @@
   "amount": 9,
   "ingredients": [
     {
-      "item": "farmersdelight:carrot_crate",
+      "item": "nullblank-kccustom:carrot_crate",
       "amount": 1
     }
   ]

@@ -1,0 +1,25 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:cod",
+		"nullblank-kccustom:cod_slice",
+		"minecraft:salmon",
+		"nullblank-kccustom:salmon_slice",
+		"minecraft:tropical_fish"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "nullblank-kccustom:tomato_sauce",
+      "amount": 1
+    },
+    {
+      "item": "nullblank-kccustom:onion",
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:fish_stew"
+}

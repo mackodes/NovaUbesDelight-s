@@ -1,53 +1,53 @@
 {
   "block.cooking_pot.boil": {
-    "subtitle": "farmersdelight.subtitles.cooking_pot.boil",
+    "subtitle": "nullblank-kccustom.subtitles.cooking_pot.boil",
     "sounds": [
-      "farmersdelight:block/cooking_pot/boil_water1",
-      "farmersdelight:block/cooking_pot/boil_water2"
+      "nullblank-kccustom:block/cooking_pot/boil_water1",
+      "nullblank-kccustom:block/cooking_pot/boil_water2"
     ]
   },
   "block.cooking_pot.boil_soup": {
-    "subtitle": "farmersdelight.subtitles.cooking_pot.boil",
+    "subtitle": "nullblank-kccustom.subtitles.cooking_pot.boil",
     "sounds": [
-      "farmersdelight:block/cooking_pot/boil_soup1",
-      "farmersdelight:block/cooking_pot/boil_soup2",
-      "farmersdelight:block/cooking_pot/boil_soup3"
+      "nullblank-kccustom:block/cooking_pot/boil_soup1",
+      "nullblank-kccustom:block/cooking_pot/boil_soup2",
+      "nullblank-kccustom:block/cooking_pot/boil_soup3"
     ]
   },
   "block.cutting_board.knife": {
-    "subtitle": "farmersdelight.subtitles.cutting_board.knife_cut",
+    "subtitle": "nullblank-kccustom.subtitles.cutting_board.knife_cut",
     "sounds": [
-      "farmersdelight:block/cutting_board/knife1",
-      "farmersdelight:block/cutting_board/knife2"
+      "nullblank-kccustom:block/cutting_board/knife1",
+      "nullblank-kccustom:block/cutting_board/knife2"
     ]
   },
   "block.skillet.sizzle": {
-    "subtitle": "farmersdelight.subtitles.skillet.sizzle",
+    "subtitle": "nullblank-kccustom.subtitles.skillet.sizzle",
     "sounds": [
-      "farmersdelight:block/skillet/sizzle1",
-      "farmersdelight:block/skillet/sizzle2",
-      "farmersdelight:block/skillet/sizzle3"
+      "nullblank-kccustom:block/skillet/sizzle1",
+      "nullblank-kccustom:block/skillet/sizzle2",
+      "nullblank-kccustom:block/skillet/sizzle3"
     ]
   },
   "block.skillet.add_food": {
-    "subtitle": "farmersdelight.subtitles.skillet.add_food",
+    "subtitle": "nullblank-kccustom.subtitles.skillet.add_food",
     "sounds": [
-      "farmersdelight:block/skillet/add_food1",
-      "farmersdelight:block/skillet/add_food2"
+      "nullblank-kccustom:block/skillet/add_food1",
+      "nullblank-kccustom:block/skillet/add_food2"
     ]
   },
   "item.skillet.attack.strong": {
     "sounds": [
-      "farmersdelight:block/skillet/attack_strong"
+      "nullblank-kccustom:block/skillet/attack_strong"
     ]
   },
   "item.skillet.attack.weak": {
     "sounds": [
-      "farmersdelight:block/skillet/attack_weak"
+      "nullblank-kccustom:block/skillet/attack_weak"
     ]
   },
   "block.stove.crackle": {
-    "subtitle": "farmersdelight.subtitles.stove.crackle",
+    "subtitle": "nullblank-kccustom.subtitles.stove.crackle",
     "sounds": [
       {
         "name": "block.campfire.crackle",
@@ -56,7 +56,7 @@
     ]
   },
   "block.cabinet.open": {
-    "subtitle": "farmersdelight.subtitles.cabinet.open",
+    "subtitle": "nullblank-kccustom.subtitles.cabinet.open",
     "sounds": [
       {
         "name": "block.barrel.open",
@@ -65,7 +65,7 @@
     ]
   },
   "block.cabinet.close": {
-    "subtitle": "farmersdelight.subtitles.cabinet.close",
+    "subtitle": "nullblank-kccustom.subtitles.cabinet.close",
     "sounds": [
       {
         "name": "block.barrel.close",
@@ -74,7 +74,7 @@
     ]
   },
   "block.tomato_bush.pick_tomatoes": {
-    "subtitle": "farmersdelight.subtitles.tomato.pick",
+    "subtitle": "nullblank-kccustom.subtitles.tomato.pick",
     "sounds": [
       {
         "name": "block.sweet_berry_bush.pick_berries",
@@ -83,7 +83,7 @@
     ]
   },
   "entity.rotten_tomato.throw": {
-    "subtitle": "farmersdelight.subtitles.rotten_tomato.throw",
+    "subtitle": "nullblank-kccustom.subtitles.rotten_tomato.throw",
     "sounds": [
       {
         "name": "entity.snowball.throw",
@@ -92,7 +92,7 @@
     ]
   },
   "entity.rotten_tomato.hit": {
-    "subtitle": "farmersdelight.subtitles.rotten_tomato.hit",
+    "subtitle": "nullblank-kccustom.subtitles.rotten_tomato.hit",
     "sounds": [
       {
         "name": "entity.slime.attack",

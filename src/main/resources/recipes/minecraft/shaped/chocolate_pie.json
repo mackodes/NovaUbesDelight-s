@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "farmersdelight:chocolate_pie",
+  "result": "nullblank-kccustom:chocolate_pie",
   "amount": 1,
   "shape": [
     "ccc",
@@ -8,11 +8,11 @@
     "xOx"
   ],
   "ingredients": {
-    "O": "farmersdelight:pie_crust",
+    "O": "nullblank-kccustom:pie_crust",
     "c": "minecraft:cocoa_beans",
     "m": [
       "minecraft:milk_bucket",
-      "farmersdelight:milk_bottle"
+      "nullblank-kccustom:milk_bottle"
     ],
     "x": "minecraft:sugar"
   }

@@ -2,11 +2,11 @@
   "credit": "Made with Blockbench",
   "parent": "block/block",
   "textures": {
-    "particle": "farmersdelight:block/honey_glazed_ham_body",
-    "ham": "farmersdelight:block/honey_glazed_ham_body",
-    "bone": "farmersdelight:block/honey_glazed_ham_bone",
-    "tray_top": "farmersdelight:block/tray_rice_berry_garnish",
-    "tray_side": "farmersdelight:block/tray_bottom"
+    "particle": "nullblank-kccustom:block/honey_glazed_ham_body",
+    "ham": "nullblank-kccustom:block/honey_glazed_ham_body",
+    "bone": "nullblank-kccustom:block/honey_glazed_ham_bone",
+    "tray_top": "nullblank-kccustom:block/tray_rice_berry_garnish",
+    "tray_side": "nullblank-kccustom:block/tray_bottom"
   },
   "elements": [
     {

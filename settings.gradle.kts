@@ -1,4 +1,4 @@
-rootProject.name = "example" // TODO: Change this to your addon id
+rootProject.name = "nullblank-kccustom"
 
 dependencyResolutionManagement {
     repositories {
@@ -8,7 +8,8 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            from("xyz.xenondevs.nova:catalog:0.24.0-alpha.1") // TODO: change this when updating to a newer Nova version
+//            from("xyz.xenondevs.nova:catalog:0.24.0-alpha.1") // TODO: change to this when updating to a newer Nova version.
+            from("xyz.xenondevs.nova:catalog:0.22.3")
         }
     }
 }

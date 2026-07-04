@@ -1,0 +1,26 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullblank-kccustom:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": "nullblank-kccustom:fried_egg",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:dried_kelp",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:porkchop",
+		"nullblank-kccustom:bacon"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullblank-kccustom:noodle_soup"
+}

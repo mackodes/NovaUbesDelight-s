@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.world.feature
+package kc.nullblank.customcontent.world.feature
 
-import kc.nullblank.farmersdelight.world.WildCropConfiguration
+import kc.nullblank.customcontent.world.WildCropConfiguration
 import net.minecraft.core.BlockPos
 import net.minecraft.core.BlockPos.MutableBlockPos
 import net.minecraft.util.RandomSource
@@ -10,7 +10,7 @@ import xyz.xenondevs.nova.world.generation.ExperimentalWorldGen
 import xyz.xenondevs.nova.world.generation.FeatureType
 import kotlin.jvm.optionals.getOrNull
 
-//SOURCE: https://github.com/vectorwing/FarmersDelight/blob/1.21/src/main/java/vectorwing/farmersdelight/common/world/feature/WildCropFeature.java
+//SOURCE: https://github.com/vectorwing/nullblank-kccustom/blob/1.21/src/main/java/vectorwing/nullblank-kccustom/common/world/feature/WildCropFeature.java
 @OptIn(ExperimentalWorldGen::class)
 object WildCropFeature : FeatureType<WildCropConfiguration>(WildCropConfiguration.CODEC) {
     

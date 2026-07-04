@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.block
+package kc.nullblank.customcontent.block
 
-import kc.nullblank.farmersdelight.registry.Blocks
+import kc.nullblank.customcontent.registry.Blocks
 import org.bukkit.GameMode
 import org.bukkit.Material
 import org.bukkit.Sound

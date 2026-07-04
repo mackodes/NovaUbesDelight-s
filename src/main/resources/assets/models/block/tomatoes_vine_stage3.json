@@ -1,9 +1,9 @@
 {
-  "parent": "farmersdelight:block/crop_with_rope",
+  "parent": "nullblank-kccustom:block/crop_with_rope",
   "render_type": "minecraft:cutout",
   "textures": {
-    "crop": "farmersdelight:block/tomatoes_vine_stage3",
-    "rope_side": "farmersdelight:block/tomatoes_coiled_rope",
-    "rope_top": "farmersdelight:block/rope_top"
+    "crop": "nullblank-kccustom:block/tomatoes_vine_stage3",
+    "rope_side": "nullblank-kccustom:block/tomatoes_coiled_rope",
+    "rope_top": "nullblank-kccustom:block/rope_top"
   }
 }

@@ -1,14 +1,14 @@
 {
   "category": "misc",
-  "result": "farmersdelight:salmon_roll",
+  "result": "nullblank-kccustom:salmon_roll",
   "amount": 2,
   "ingredients": [
     {
-      "item": "farmersdelight:salmon_slice",
+      "item": "nullblank-kccustom:salmon_slice",
       "amount": 2
     },
     {
-      "item": "farmersdelight:cooked_rice",
+      "item": "nullblank-kccustom:cooked_rice",
       "amount": 1
     }
   ]

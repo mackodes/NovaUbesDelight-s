@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "farmersdelight:block/red_mushroom_colony_stage2"
+    "cross": "nullblank-kccustom:block/red_mushroom_colony_stage2"
   }
 }

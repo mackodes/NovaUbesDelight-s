@@ -1,14 +1,14 @@
 {
   "category": "misc",
-  "result": "farmersdelight:cod_roll",
+  "result": "nullblank-kccustom:cod_roll",
   "amount": 2,
   "ingredients": [
     {
-      "item": "farmersdelight:cod_slice",
+      "item": "nullblank-kccustom:cod_slice",
       "amount": 2
     },
     {
-      "item": "farmersdelight:cooked_rice",
+      "item": "nullblank-kccustom:cooked_rice",
       "amount": 1
     }
   ]

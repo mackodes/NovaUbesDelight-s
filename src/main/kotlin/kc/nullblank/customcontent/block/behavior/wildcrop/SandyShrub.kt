@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.block.behavior.wildcrop
+package kc.nullblank.customcontent.block.behavior.wildcrop
 
-import kc.nullblank.farmersdelight.block.behavior.WildcropBlock
+import kc.nullblank.customcontent.block.behavior.WildcropBlock
 import org.bukkit.inventory.ItemStack
 
 class SandyShrub : WildcropBlock() {

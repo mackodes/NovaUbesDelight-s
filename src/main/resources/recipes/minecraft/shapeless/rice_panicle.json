@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:rice_panicle",
+  "result": "nullblank-kccustom:rice_panicle",
   "amount": 9,
   "ingredients": [
     {
-      "item": "farmersdelight:rice_bale",
+      "item": "nullblank-kccustom:rice_bale",
       "amount": 1
     }
   ]

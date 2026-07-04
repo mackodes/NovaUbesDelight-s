@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "farmersdelight:bacon_sandwich",
+  "result": "nullblank-kccustom:bacon_sandwich",
   "amount": 1,
   "ingredients": [
     {
@@ -8,18 +8,18 @@
       "amount": 1
     },
     {
-      "item": "farmersdelight:cooked_bacon",
+      "item": "nullblank-kccustom:cooked_bacon",
       "amount": 1
     },
     {
       "item": [
-		    "farmersdelight:cabbage",
-		    "farmersdelight:cabbage_leaf"
+		    "nullblank-kccustom:cabbage",
+		    "nullblank-kccustom:cabbage_leaf"
 	  ],
       "amount": 1
     },
     {
-      "item": "farmersdelight:tomato",
+      "item": "nullblank-kccustom:tomato",
       "amount": 1
     }
   ]

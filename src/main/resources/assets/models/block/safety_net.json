@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "render_type": "minecraft:cutout",
   "textures": {
-    "net": "farmersdelight:block/safety_net",
-    "particle": "farmersdelight:block/safety_net"
+    "net": "nullblank-kccustom:block/safety_net",
+    "particle": "nullblank-kccustom:block/safety_net"
   },
   "elements": [
     {

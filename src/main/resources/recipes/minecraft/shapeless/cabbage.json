@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "farmersdelight:cabbage",
+  "result": "nullblank-kccustom:cabbage",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:cabbage_crate",
+      "item": "nullblank-kccustom:cabbage_crate",
       "amount": 1
     }
   ]

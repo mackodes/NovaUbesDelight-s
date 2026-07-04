@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.recipe.cuttingboard
+package kc.nullblank.customcontent.recipe.cuttingboard
 
 import org.bukkit.inventory.ItemStack
 import kotlin.random.Random

@@ -1,30 +1,30 @@
 {
   "category": "misc",
-  "result": "farmersdelight:barbecue_stick",
+  "result": "nullblank-kccustom:barbecue_stick",
   "amount": 1,
   "ingredients": [
     {
-      "item": "farmersdelight:tomato",
+      "item": "nullblank-kccustom:tomato",
       "amount": 1
     },
     {
-      "item": "farmersdelight:onion",
+      "item": "nullblank-kccustom:onion",
       "amount": 1
     },
     {
       "items": [
         "minecraft:cooked_beef",
-		    "farmersdelight:beef_patty",
+		    "nullblank-kccustom:beef_patty",
         "minecraft:cooked_porkchop",
-		    "farmersdelight:cooked_bacon",
+		    "nullblank-kccustom:cooked_bacon",
         "minecraft:cooked_chicken",
-		    "farmersdelight:cooked_chicken_cuts",
+		    "nullblank-kccustom:cooked_chicken_cuts",
         "minecraft:cooked_mutton",
-		    "farmersdelight:cooked_mutton_chops",
+		    "nullblank-kccustom:cooked_mutton_chops",
 		    "minecraft:cooked_cod",
-		    "farmersdelight:cooked_cod_slice",
+		    "nullblank-kccustom:cooked_cod_slice",
 		    "minecraft:cooked_salmon",
-		    "farmersdelight:cooked_salmon_slice",
+		    "nullblank-kccustom:cooked_salmon_slice",
         "minecraft:cooked_rabbit"
       ],
       "amount": 1

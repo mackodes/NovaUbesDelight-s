@@ -1,8 +1,8 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
-import kc.nullblank.farmersdelight.block.BlockStateProperties
-import kc.nullblank.farmersdelight.util.getCraftingRemainingItem
-import kc.nullblank.farmersdelight.util.hasCraftingRemainingItem
+import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.util.getCraftingRemainingItem
+import kc.nullblank.customcontent.util.hasCraftingRemainingItem
 import net.kyori.adventure.text.Component
 import org.bukkit.GameMode
 import org.bukkit.Material
@@ -90,7 +90,7 @@ abstract class FeastBlock(private val hasLeftovers: Boolean) : BlockBehavior {
                 pos.world.playSound(pos.location, Sound.ITEM_ARMOR_EQUIP_GENERIC, SoundCategory.BLOCKS, 1.0f, 1.0f)
                 return true
             } else {
-                player.sendMessage(Component.translatable("farmersdelight.block.feast.use_container", serving.getCraftingRemainingItem().effectiveName()))
+                player.sendMessage(Component.translatable("nullblank-kccustom.block.feast.use_container", serving.getCraftingRemainingItem().effectiveName()))
             }
         }
         return false

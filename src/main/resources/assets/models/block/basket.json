@@ -3,11 +3,11 @@
   "render_type": "minecraft:cutout",
   "parent": "block/block",
   "textures": {
-    "top": "farmersdelight:block/basket_top",
-    "bottom": "farmersdelight:block/basket_bottom",
-    "particle": "farmersdelight:block/basket_bottom",
-    "side": "farmersdelight:block/basket_side",
-    "handle": "farmersdelight:block/basket_handle"
+    "top": "nullblank-kccustom:block/basket_top",
+    "bottom": "nullblank-kccustom:block/basket_bottom",
+    "particle": "nullblank-kccustom:block/basket_bottom",
+    "side": "nullblank-kccustom:block/basket_side",
+    "handle": "nullblank-kccustom:block/basket_handle"
   },
   "elements": [
     {

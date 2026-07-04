@@ -1,8 +1,8 @@
-package kc.nullblank.farmersdelight.block
+package kc.nullblank.customcontent.block
 
-import kc.nullblank.farmersdelight.registry.Blocks
-import kc.nullblank.farmersdelight.registry.Tags
-import kc.nullblank.farmersdelight.util.isTag
+import kc.nullblank.customcontent.registry.Blocks
+import kc.nullblank.customcontent.registry.Tags
+import kc.nullblank.customcontent.util.isTag
 import org.bukkit.Location
 import org.bukkit.Sound
 import org.bukkit.SoundCategory

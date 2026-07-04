@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.recipe.cuttingboard
+package kc.nullblank.customcontent.recipe.cuttingboard
 
 import xyz.xenondevs.nova.world.item.tool.ToolCategory
 import xyz.xenondevs.nova.world.item.tool.VanillaToolCategories
@@ -29,7 +29,7 @@ enum class ToolType {
     
     companion object {
         fun fromString(value: String): ToolType = when (value) {
-            "farmersdelight:tool_action" -> FARMERS_DELIGHT_TOOL_ACTION
+            "nullblank-kccustom:tool_action" -> FARMERS_DELIGHT_TOOL_ACTION
             else -> OTHER
         }
     }

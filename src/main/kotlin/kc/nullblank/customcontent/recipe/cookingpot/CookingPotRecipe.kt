@@ -1,6 +1,6 @@
-package kc.nullblank.farmersdelight.recipe.cookingpot
+package kc.nullblank.customcontent.recipe.cookingpot
 
-import kc.nullblank.farmersdelight.registry.RecipeTypes
+import kc.nullblank.customcontent.registry.RecipeTypes
 import net.kyori.adventure.key.Key
 import org.bukkit.inventory.ItemStack
 import org.bukkit.inventory.RecipeChoice

@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.listener
+package kc.nullblank.customcontent.listener
 
-import kc.nullblank.farmersdelight.registry.Items
-import kc.nullblank.farmersdelight.util.isKnife
+import kc.nullblank.customcontent.registry.Items
+import kc.nullblank.customcontent.util.isKnife
 import org.bukkit.enchantments.Enchantment
 import org.bukkit.entity.EntityType
 import org.bukkit.event.EventHandler

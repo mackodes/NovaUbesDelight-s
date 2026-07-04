@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.block.behavior
+package kc.nullblank.customcontent.block.behavior
 
 import org.bukkit.GameMode
 import org.bukkit.Material

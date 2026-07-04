@@ -1,7 +1,7 @@
-package kc.nullblank.farmersdelight.block.behavior.pie
+package kc.nullblank.customcontent.block.behavior.pie
 
-import kc.nullblank.farmersdelight.block.behavior.PieBlock
-import kc.nullblank.farmersdelight.registry.Items
+import kc.nullblank.customcontent.block.behavior.PieBlock
+import kc.nullblank.customcontent.registry.Items
 import org.bukkit.inventory.ItemStack
 
 object SweetBerryCheesecake : PieBlock() {

@@ -1,10 +1,10 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"tray_top": "farmersdelight:block/tray_top",
-		"food": "farmersdelight:block/rice_roll_medley",
-		"particle": "farmersdelight:block/rice_roll_medley",
-		"tray_bottom": "farmersdelight:block/tray_bottom"
+		"tray_top": "nullblank-kccustom:block/tray_top",
+		"food": "nullblank-kccustom:block/rice_roll_medley",
+		"particle": "nullblank-kccustom:block/rice_roll_medley",
+		"tray_bottom": "nullblank-kccustom:block/tray_bottom"
 	},
 	"elements": [
 		{

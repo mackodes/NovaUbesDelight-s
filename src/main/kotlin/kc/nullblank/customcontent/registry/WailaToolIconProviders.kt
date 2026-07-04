@@ -1,12 +1,12 @@
-package kc.nullblank.farmersdelight.registry
+package kc.nullblank.customcontent.registry
 
-import kc.nullblank.farmersdelight.NovaFarmersDelight.registerWailaToolIconProvider
-import kc.nullblank.farmersdelight.WailaToolIconProvider
+import kc.nullblank.customcontent.KCCustomNovaAddon.registerWailaToolIconProvider
+import kc.nullblank.customcontent.WailaToolIconProvider
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
 
 @Suppress("unused")
 @Init(stage = InitStage.PRE_WORLD)
 object WailaToolIconProviders {
-    val ACTIProvider = registerWailaToolIconProvider("farmersdelight", WailaToolIconProvider)
+    val ACTIProvider = registerWailaToolIconProvider("nullblank-kccustom", WailaToolIconProvider)
 }

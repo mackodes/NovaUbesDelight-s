@@ -1,4 +1,4 @@
-package kc.nullblank.farmersdelight.util
+package kc.nullblank.customcontent.util
 
 import java.util.*
 import java.util.function.Predicate

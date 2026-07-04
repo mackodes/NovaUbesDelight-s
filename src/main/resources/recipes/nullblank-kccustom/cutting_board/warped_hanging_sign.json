@@ -1,0 +1,17 @@
+{
+  "type": "nullblank-kccustom:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:warped_hanging_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:warped_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullblank-kccustom:tool_action",
+    "action": "axe_dig"
+  }
+}
