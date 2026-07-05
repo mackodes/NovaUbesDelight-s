@@ -1,0 +1,7 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "ubesdelight:item/cabbage_rolls"
+                 }
+}
+

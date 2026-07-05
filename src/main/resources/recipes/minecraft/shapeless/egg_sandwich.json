@@ -1,0 +1,15 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:egg_sandwich",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:bread",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:fried_egg",
+      "amount": 2
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+    "time":  200,
+    "experience":  2,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:chicken",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lemongrass",
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:sugar",
+                                         "minecraft:honey_bottle",
+                                         "ubesdelight:sugar_brown"
+                                     ],
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:chicken_inasal",
+    "amount":  1
+}

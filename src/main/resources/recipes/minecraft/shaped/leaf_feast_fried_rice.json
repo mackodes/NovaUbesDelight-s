@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_fried_rice",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:fried_rice",
+                        "B":  "#minecraft:leaves"
+                    }
+}

@@ -1,5 +1,7 @@
-# Nova-Addon-Template
-Template for creating Nova addons
+# NovaUbesDelight
 
-# Create your own Nova addon
-Visit [our documentation](https://xenondevs.xyz/docs/nova/addon/) for a guide on how to create Nova addons
+Nova addon port of Ube's Delight content.
+
+Addon display name: `UbesDelight`
+Resource namespace: `ubesdelight`
+Main class: `kc.nullblank.ubesdelight.UbesDelight`

@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:chocolate_pie",
+  "amount": 1,
+  "shape": [
+    "ccc",
+    "mmm",
+    "xOx"
+  ],
+  "ingredients": {
+    "O": "ubesdelight:pie_crust",
+    "c": "minecraft:cocoa_beans",
+    "m": [
+      "minecraft:milk_bucket",
+      "ubesdelight:milk_bottle"
+    ],
+    "x": "minecraft:sugar"
+  }
+}

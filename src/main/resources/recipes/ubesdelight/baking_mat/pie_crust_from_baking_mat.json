@@ -1,0 +1,35 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        }
+                    ],
+    "processing_stages":  [
+
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:pie_crust"
+                   },
+                   {
+                       "item":  "ubesdelight:pie_crust",
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

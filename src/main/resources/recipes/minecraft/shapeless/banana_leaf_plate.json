@@ -1,0 +1,11 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:banana_leaf_plate",
+    "amount":  1,
+    "ingredients":  [
+                        {
+                            "item":  "#minecraft:leaves",
+                            "amount":  1
+                        }
+                    ]
+}

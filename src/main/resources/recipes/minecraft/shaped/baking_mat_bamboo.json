@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:baking_mat_bamboo",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "ABA",
+                  "AAA"
+              ],
+    "ingredients":  {
+                        "A":  "minecraft:bamboo",
+                        "B":  "minecraft:honeycomb"
+                    }
+}

@@ -1,0 +1,27 @@
+{
+    "time":  100,
+    "experience":  0,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "minecraft:wheat",
+                                         "ubesdelight:rice"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:sugar",
+                                         "minecraft:honey_bottle",
+                                         "ubesdelight:sugar_brown"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:milk_powder",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:raw_polvorone",
+    "amount":  4
+}

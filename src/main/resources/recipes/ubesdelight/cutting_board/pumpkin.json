@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:pumpkin"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "ubesdelight:pumpkin_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

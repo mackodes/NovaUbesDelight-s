@@ -1,0 +1,44 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "items":  [
+                                          "ubesdelight:wheat_dough"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "item":  "minecraft:cocoa_beans"
+                        }
+                    ],
+    "processing_stages":  [
+                              {
+                                  "item":  "ubesdelight:hopia_munggo_stage0"
+                              },
+                              {
+                                  "item":  "ubesdelight:hopia_munggo_stage1"
+                              },
+                              {
+                                  "item":  "ubesdelight:hopia_munggo_stage2"
+                              }
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:hopia_munggo_raw",
+                       "count":  2
+                   },
+                   {
+                       "item":  "ubesdelight:hopia_munggo_raw",
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

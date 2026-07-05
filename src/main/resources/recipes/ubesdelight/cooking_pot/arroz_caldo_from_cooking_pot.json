@@ -1,0 +1,35 @@
+{
+    "time":  200,
+    "experience":  4,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:chicken",
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:wheat",
+                                         "ubesdelight:rice"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:garlic",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:ginger",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lemongrass",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:fish_sauce_bottle",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:arroz_caldo",
+    "amount":  1
+}

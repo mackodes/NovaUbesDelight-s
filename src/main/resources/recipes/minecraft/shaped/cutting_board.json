@@ -1,0 +1,13 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:cutting_board",
+  "amount": 1,
+  "shape": [
+    "/##",
+    "/##"
+  ],
+  "ingredients": {
+    "#": "#minecraft:planks",
+    "/": "minecraft:stick"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:honey_glazed_ham_block",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:sweet_berries",
+      "amount": 4
+    },
+    {
+      "item": "minecraft:honey_bottle",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:smoked_ham",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:cooked_rice",
+      "amount": 2
+    },
+    {
+      "item": "minecraft:bowl",
+      "amount": 1
+    }
+  ]
+}

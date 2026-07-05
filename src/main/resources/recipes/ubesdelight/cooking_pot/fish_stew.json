@@ -1,0 +1,25 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:cod",
+		"ubesdelight:cod_slice",
+		"minecraft:salmon",
+		"ubesdelight:salmon_slice",
+		"minecraft:tropical_fish"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato_sauce",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:fish_stew"
+}

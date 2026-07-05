@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:warped_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:warped_planks"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

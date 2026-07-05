@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:tomato_seeds",
+  "amount": 1,
+  "ingredients": [
+    {
+      "items": [
+        "ubesdelight:tomato",
+        "ubesdelight:rotten_tomato"
+      ],
+      "amount": 1
+    }
+  ]
+}

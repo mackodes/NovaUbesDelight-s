@@ -1,0 +1,10 @@
+{
+    "category":  "food",
+    "result":  "ubesdelight:milk_powder",
+    "amount":  1,
+    "experience":  0.2,
+    "time":  100,
+    "input":  [
+                  "ubesdelight:milk_bottle"
+              ]
+}

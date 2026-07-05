@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": "ubesdelight:rice_bale",
+  "amount": 1,
+  "shape": [
+    "###",
+    "###",
+    "###"
+  ],
+  "ingredients": {
+    "#": "ubesdelight:rice_panicle"
+  }
+}

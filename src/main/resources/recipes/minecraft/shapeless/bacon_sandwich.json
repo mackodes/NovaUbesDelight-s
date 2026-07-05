@@ -1,0 +1,26 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:bacon_sandwich",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:bread",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:cooked_bacon",
+      "amount": 1
+    },
+    {
+      "item": [
+		    "ubesdelight:cabbage",
+		    "ubesdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+    "type":  "ubesdelight:cutting_board",
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:wild_lemongrass",
+                            "amount":  1
+                        }
+                    ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:lemongrass",
+                       "count":  1
+                   },
+                   {
+                       "item":  "minecraft:lime_dye",
+                       "count":  1
+                   },
+                   {
+                       "item":  "minecraft:lime_dye",
+                       "count":  1,
+                       "chance":  0.5
+                   }
+               ],
+    "tool":  {
+                 "tag":  "forge:tools/knives"
+             }
+}

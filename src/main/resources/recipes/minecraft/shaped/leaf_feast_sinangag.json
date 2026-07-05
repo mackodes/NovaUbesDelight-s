@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_sinangag",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:sinangag",
+                        "B":  "#minecraft:leaves"
+                    }
+}

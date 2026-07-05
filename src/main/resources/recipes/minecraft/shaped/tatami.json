@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": "ubesdelight:tatami",
+  "amount": 2,
+  "shape": [
+    "cs",
+    "sc"
+  ],
+  "ingredients": {
+    "c": "ubesdelight:canvas",
+    "s": "ubesdelight:straw"
+  }
+}

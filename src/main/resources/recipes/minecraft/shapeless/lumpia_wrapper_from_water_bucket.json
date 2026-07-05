@@ -1,0 +1,22 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:lumpia_wrapper",
+    "amount":  32,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "minecraft:wheat",
+                                         "ubesdelight:rice"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:egg",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:water_bucket",
+                            "amount":  1
+                        }
+                    ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_cod"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "ubesdelight:cooked_cod_slice"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "ubesdelight:tomato",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:beetroot",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:beetroot",
+		"minecraft:carrot",
+		"ubesdelight:onion",
+		"minecraft:potato",
+		"ubesdelight:tomato"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:ratatouille"
+}

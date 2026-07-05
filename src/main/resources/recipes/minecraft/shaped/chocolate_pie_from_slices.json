@@ -1,0 +1,12 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:chocolate_pie",
+  "amount": 1,
+  "shape": [
+    "##",
+    "##"
+  ],
+  "ingredients": {
+    "#": "ubesdelight:chocolate_pie_slice"
+  }
+}

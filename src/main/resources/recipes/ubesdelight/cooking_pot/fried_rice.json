@@ -1,0 +1,23 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "ubesdelight:rice",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:egg",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:carrot",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:fried_rice"
+}

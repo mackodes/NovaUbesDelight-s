@@ -1,0 +1,45 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "items":  [
+                                          "ubesdelight:wheat_dough"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "item":  "minecraft:bread"
+                        }
+                    ],
+    "processing_stages":  [
+                              {
+                                  "item":  "ubesdelight:pandesal_stage0"
+                              },
+                              {
+                                  "item":  "ubesdelight:pandesal_stage1"
+                              },
+                              {
+                                  "item":  "ubesdelight:pandesal_stage2"
+                              }
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:pandesal_raw",
+                       "count":  4
+                   },
+                   {
+                       "item":  "ubesdelight:pandesal_raw",
+                       "count":  2,
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

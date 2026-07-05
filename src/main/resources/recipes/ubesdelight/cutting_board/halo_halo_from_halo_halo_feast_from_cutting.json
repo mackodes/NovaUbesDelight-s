@@ -1,0 +1,18 @@
+{
+    "type":  "ubesdelight:cutting_board",
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:halo_halo_feast",
+                            "amount":  1
+                        }
+                    ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:halo_halo",
+                       "count":  4
+                   }
+               ],
+    "tool":  {
+                 "tag":  "forge:tools/knives"
+             }
+}

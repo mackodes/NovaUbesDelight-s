@@ -1,0 +1,8 @@
+{
+  "feature": "ubesdelight:patch_sandy_shrub",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

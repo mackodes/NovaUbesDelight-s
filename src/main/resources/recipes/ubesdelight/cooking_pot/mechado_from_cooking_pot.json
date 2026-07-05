@@ -1,0 +1,43 @@
+{
+    "time":  200,
+    "experience":  4,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:beef",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:onion",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:garlic",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:tomato",
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:carrot",
+                                         "minecraft:potato",
+                                         "minecraft:beetroot",
+                                         "ubesdelight:cabbage",
+                                         "ubesdelight:onion",
+                                         "ubesdelight:tomato",
+                                         "ubesdelight:garlic",
+                                         "ubesdelight:ginger",
+                                         "ubesdelight:lemongrass",
+                                         "ubesdelight:ube"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:fish_sauce_bottle",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:mechado",
+    "amount":  1
+}

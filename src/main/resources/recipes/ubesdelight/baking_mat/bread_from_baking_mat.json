@@ -1,0 +1,29 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        }
+                    ],
+    "processing_stages":  [
+
+                          ],
+    "result":  [
+                   {
+                       "item":  "minecraft:bread"
+                   },
+                   {
+                       "item":  "minecraft:bread",
+                       "chance":  0.2
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

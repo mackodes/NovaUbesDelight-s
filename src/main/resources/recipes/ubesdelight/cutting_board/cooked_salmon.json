@@ -1,0 +1,20 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_salmon"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "ubesdelight:cooked_salmon_slice"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

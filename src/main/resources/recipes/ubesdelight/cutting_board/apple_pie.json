@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:apple_pie"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "ubesdelight:apple_pie_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:jungle_hanging_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:jungle_planks"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

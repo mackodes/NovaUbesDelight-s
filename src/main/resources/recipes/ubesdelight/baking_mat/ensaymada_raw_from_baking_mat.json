@@ -1,0 +1,50 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "items":  [
+                                          "ubesdelight:wheat_dough"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        }
+                    ],
+    "processing_stages":  [
+                              {
+                                  "item":  "ubesdelight:ensaymada_stage0"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_stage1"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_stage2"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_stage3"
+                              }
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:ensaymada_raw",
+                       "count":  2
+                   },
+                   {
+                       "item":  "ubesdelight:ensaymada_raw",
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

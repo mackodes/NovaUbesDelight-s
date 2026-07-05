@@ -1,0 +1,33 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:grilled_salmon",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": [
+        "minecraft:cooked_salmon",
+        "ubesdelight:cooked_salmon_slice"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "minecraft:sweet_berries",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:bowl",
+      "amount": 1
+    },
+    {
+      "item": [
+        "ubesdelight:cabbage",
+        "ubesdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    }
+  ]
+}

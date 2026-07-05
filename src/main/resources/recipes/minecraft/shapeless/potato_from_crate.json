@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "minecraft:potato",
+  "amount": 9,
+  "ingredients": [
+    {
+      "item": "ubesdelight:potato_crate",
+      "amount": 1
+    }
+  ]
+}

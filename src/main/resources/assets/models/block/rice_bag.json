@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "ubesdelight:block/rice_bag_bottom",
+    "east": "ubesdelight:block/rice_bag_side",
+    "north": "ubesdelight:block/rice_bag_side_tied",
+    "particle": "ubesdelight:block/rice_bag_top",
+    "south": "ubesdelight:block/rice_bag_side_tied",
+    "up": "ubesdelight:block/rice_bag_top",
+    "west": "ubesdelight:block/rice_bag_side"
+  }
+}

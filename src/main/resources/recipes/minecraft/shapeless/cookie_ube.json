@@ -1,0 +1,19 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:cookie_ube",
+    "amount":  8,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:ube",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:wheat",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:wheat",
+                            "amount":  1
+                        }
+                    ]
+}

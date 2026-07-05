@@ -1,0 +1,17 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:halo_halo_feast",
+    "amount":  1,
+    "shape":  [
+                  "   ",
+                  "ABA",
+                  " A "
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:halo_halo",
+                        "B":  [
+                                  "minecraft:milk_bucket",
+                                  "ubesdelight:milk_bottle"
+                              ]
+                    }
+}

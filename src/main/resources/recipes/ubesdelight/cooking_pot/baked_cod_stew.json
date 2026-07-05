@@ -1,0 +1,26 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+        "minecraft:cod",
+		"ubesdelight:cod_slice"
+      ],
+      "amount": 1
+    },
+    {
+      "item": "minecraft:potato",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:egg",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:baked_cod_stew"
+}

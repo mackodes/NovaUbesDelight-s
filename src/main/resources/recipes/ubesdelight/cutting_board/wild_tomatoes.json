@@ -1,0 +1,24 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:wild_tomatoes"
+    }
+  ],
+  "result": [
+    {
+      "item": "ubesdelight:tomato_seeds"
+    },
+    {
+      "chance": 0.2,
+      "item": "ubesdelight:tomato"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

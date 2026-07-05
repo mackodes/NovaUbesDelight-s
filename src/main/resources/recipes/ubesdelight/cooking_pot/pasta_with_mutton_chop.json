@@ -1,0 +1,22 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:mutton",
+		"ubesdelight:mutton_chops"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato_sauce",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:pasta_with_mutton_chop"
+}

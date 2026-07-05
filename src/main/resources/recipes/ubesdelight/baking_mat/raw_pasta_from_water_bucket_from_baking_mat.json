@@ -1,0 +1,36 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:water_bucket"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        }
+                    ],
+    "processing_stages":  [
+
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:raw_pasta",
+                       "count":  2
+                   },
+                   {
+                       "item":  "ubesdelight:raw_pasta",
+                       "chance":  0.2
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

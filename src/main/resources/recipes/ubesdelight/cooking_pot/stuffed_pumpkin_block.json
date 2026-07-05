@@ -1,0 +1,40 @@
+{
+  "time": 400,
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "item": "ubesdelight:rice",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:brown_mushroom",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:potato",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:sweet_berries",
+		"minecraft:glow_berries"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:beetroot",
+		"minecraft:carrot",
+		"ubesdelight:onion",
+		"minecraft:potato",
+		"ubesdelight:tomato"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:stuffed_pumpkin_block"
+}

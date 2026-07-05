@@ -1,0 +1,19 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:rice_panicle"
+    }
+  ],
+  "result": [
+    {
+      "item": "ubesdelight:rice"
+    },
+    {
+      "item": "ubesdelight:straw"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

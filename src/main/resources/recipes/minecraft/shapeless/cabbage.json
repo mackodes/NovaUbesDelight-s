@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:cabbage",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "ubesdelight:cabbage_crate",
+      "amount": 1
+    }
+  ]
+}

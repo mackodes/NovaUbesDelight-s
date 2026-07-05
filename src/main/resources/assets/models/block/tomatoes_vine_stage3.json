@@ -1,0 +1,9 @@
+{
+  "parent": "ubesdelight:block/crop_with_rope",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crop": "ubesdelight:block/tomatoes_vine_stage3",
+    "rope_side": "ubesdelight:block/tomatoes_coiled_rope",
+    "rope_top": "ubesdelight:block/rope_top"
+  }
+}

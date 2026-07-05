@@ -1,0 +1,64 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:egg"
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        }
+                    ],
+    "processing_stages":  [
+
+                          ],
+    "result":  [
+                   {
+                       "item":  "minecraft:cake"
+                   },
+                   {
+                       "item":  "minecraft:cake",
+                       "chance":  0.5
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

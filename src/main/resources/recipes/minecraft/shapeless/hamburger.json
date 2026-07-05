@@ -1,0 +1,30 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:hamburger",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:bread",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:beef_patty",
+      "amount": 1
+    },
+    {
+      "item": [
+        "ubesdelight:cabbage",
+        "ubesdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    }
+  ]
+}

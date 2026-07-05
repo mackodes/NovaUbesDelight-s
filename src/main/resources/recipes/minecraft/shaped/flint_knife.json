@@ -1,0 +1,13 @@
+{
+  "category": "equipment",
+  "result": "ubesdelight:flint_knife",
+  "amount": 1,
+  "shape": [
+    "m",
+    "s"
+  ],
+  "ingredients": {
+    "m": "minecraft:flint",
+    "s": "minecraft:stick"
+  }
+}

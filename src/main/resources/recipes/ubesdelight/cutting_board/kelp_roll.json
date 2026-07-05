@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:kelp_roll"
+    }
+  ],
+  "result": [
+    {
+      "count": 3,
+      "item": "ubesdelight:kelp_roll_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

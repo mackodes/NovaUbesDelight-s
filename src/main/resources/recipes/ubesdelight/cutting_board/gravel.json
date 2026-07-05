@@ -1,0 +1,21 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:flint"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "shovel_dig"
+  }
+}

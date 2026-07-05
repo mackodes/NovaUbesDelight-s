@@ -1,0 +1,32 @@
+{
+    "time":  200,
+    "experience":  4,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:beef",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:bone",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:onion",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:cabbage",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:fish_sauce_bottle",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lemongrass",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:bulalo",
+    "amount":  1
+}

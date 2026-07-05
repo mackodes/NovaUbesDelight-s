@@ -1,0 +1,9 @@
+{
+  "category": "food",
+  "result": "ubesdelight:cooked_cod_slice",
+  "experience": 0.35,
+  "time": 200,
+  "input": [
+    "ubesdelight:cod_slice"
+  ]
+}

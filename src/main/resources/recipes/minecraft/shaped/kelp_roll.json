@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:kelp_roll",
+  "amount": 1,
+  "shape": [
+    "RXR",
+    "###"
+  ],
+  "ingredients": {
+    "#": "minecraft:dried_kelp",
+    "R": "ubesdelight:cooked_rice",
+    "X": "minecraft:carrot"
+  }
+}

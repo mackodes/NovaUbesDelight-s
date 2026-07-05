@@ -1,0 +1,17 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:milk_tea_ube_feast",
+    "amount":  1,
+    "shape":  [
+                  "   ",
+                  "ABA",
+                  " A "
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:milk_tea_ube",
+                        "B":  [
+                                  "minecraft:milk_bucket",
+                                  "ubesdelight:milk_bottle"
+                              ]
+                    }
+}

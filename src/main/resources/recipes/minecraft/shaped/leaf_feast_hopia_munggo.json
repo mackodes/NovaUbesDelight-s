@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_hopia_munggo",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:hopia_munggo",
+                        "B":  "#minecraft:leaves"
+                    }
+}

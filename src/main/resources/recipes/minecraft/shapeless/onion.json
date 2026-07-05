@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:onion",
+  "amount": 9,
+  "ingredients": [
+    {
+      "item": "ubesdelight:onion_crate",
+      "amount": 1
+    }
+  ]
+}

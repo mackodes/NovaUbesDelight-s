@@ -1,0 +1,25 @@
+{
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "ubesdelight:patch_sandy_shrub",
+      "ubesdelight:patch_wild_beetroots",
+      "ubesdelight:patch_wild_cabbages",
+      "ubesdelight:patch_wild_carrots",
+      "ubesdelight:patch_wild_onions",
+      "ubesdelight:patch_wild_potatoes",
+      "ubesdelight:patch_wild_rice",
+      "ubesdelight:patch_wild_tomatoes"
+    ],
+    []
+  ]
+}

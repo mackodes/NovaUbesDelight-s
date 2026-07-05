@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "pickaxe_dig"
+  }
+}

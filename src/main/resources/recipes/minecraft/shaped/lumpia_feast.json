@@ -1,0 +1,13 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:lumpia_feast",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:lumpia",
+                        "B":  "#minecraft:leaves"
+                    }
+}

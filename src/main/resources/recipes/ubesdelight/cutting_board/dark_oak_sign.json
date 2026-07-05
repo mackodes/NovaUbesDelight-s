@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:dark_oak_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:dark_oak_planks"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

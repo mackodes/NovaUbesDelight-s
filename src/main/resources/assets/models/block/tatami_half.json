@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ubesdelight:block/tatami_mat_half"
+  }
+}

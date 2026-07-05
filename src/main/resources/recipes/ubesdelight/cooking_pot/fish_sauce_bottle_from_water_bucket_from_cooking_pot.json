@@ -1,0 +1,21 @@
+{
+    "time":  200,
+    "experience":  0,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "minecraft:cod",
+                                         "minecraft:salmon",
+                                         "minecraft:tropical_fish",
+                                         "minecraft:pufferfish"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:water_bucket",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:fish_sauce_bottle",
+    "amount":  4
+}

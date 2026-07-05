@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:full_tatami_mat",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "ubesdelight:half_tatami_mat",
+      "amount": 2
+    }
+  ]
+}

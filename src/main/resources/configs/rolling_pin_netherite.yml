@@ -1,0 +1,21 @@
+# Tools Options
+tool_level: minecraft:netherite
+tool_category: ubesdelight:rolling_pin
+break_speed: 1.0
+attack_damage: 5.0
+attack_speed: 1.2
+can_sweep_attack: false
+can_break_blocks_in_creative: false
+
+# Damageable Options
+max_durability: 2031
+item_damage_on_attack_entity: 2
+item_damage_on_break_block: 1
+repair_ingredient: "minecraft:netherite_ingot"
+
+# Enchantable Options
+enchantment_value: 15
+supported_enchantments:
+  - minecraft:knockback
+  - minecraft:vanishing_curse
+  - minecraft:unbreaking

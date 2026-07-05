@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:straw",
+  "amount": 9,
+  "ingredients": [
+    {
+      "item": "ubesdelight:straw_bale",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "time":  200,
+    "experience":  1,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:rice",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:garlic",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:sinangag",
+    "amount":  1
+}

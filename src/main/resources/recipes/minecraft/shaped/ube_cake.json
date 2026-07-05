@@ -1,0 +1,24 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:ube_cake",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "BEB",
+                  "CFC"
+              ],
+    "ingredients":  {
+                        "A":  [
+                                  "minecraft:milk_bucket",
+                                  "ubesdelight:milk_bottle"
+                              ],
+                        "B":  [
+                                  "minecraft:sugar",
+                                  "minecraft:honey_bottle",
+                                  "ubesdelight:sugar_brown"
+                              ],
+                        "C":  "minecraft:wheat",
+                        "E":  "minecraft:egg",
+                        "F":  "ubesdelight:ube"
+                    }
+}

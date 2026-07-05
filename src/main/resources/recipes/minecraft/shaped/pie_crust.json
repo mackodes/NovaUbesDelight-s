@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:pie_crust",
+  "amount": 1,
+  "shape": [
+    "wMw",
+    " w "
+  ],
+  "ingredients": {
+    "M": [
+      "minecraft:milk_bucket",
+      "ubesdelight:milk_bottle"
+    ],
+    "w": "minecraft:wheat"
+  }
+}

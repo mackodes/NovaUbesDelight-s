@@ -1,0 +1,23 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:rice_roll_medley_block",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "ubesdelight:kelp_roll_slice",
+      "amount": 3
+    },
+    {
+      "item": "ubesdelight:salmon_roll",
+      "amount": 3
+    },
+    {
+      "item": "ubesdelight:cod_roll",
+      "amount": 2
+    },
+    {
+      "item": "minecraft:bowl",
+      "amount": 1
+    }
+  ]
+}

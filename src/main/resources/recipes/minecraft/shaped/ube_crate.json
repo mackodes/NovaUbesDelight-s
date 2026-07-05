@@ -1,0 +1,13 @@
+{
+    "category":  "building",
+    "result":  "ubesdelight:ube_crate",
+    "amount":  1,
+    "shape":  [
+                  "###",
+                  "###",
+                  "###"
+              ],
+    "ingredients":  {
+                        "#":  "ubesdelight:ube"
+                    }
+}

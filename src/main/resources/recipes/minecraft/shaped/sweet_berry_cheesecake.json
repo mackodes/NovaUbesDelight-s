@@ -1,0 +1,18 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:sweet_berry_cheesecake",
+  "amount": 1,
+  "shape": [
+    "sss",
+    "sss",
+    "mOm"
+  ],
+  "ingredients": {
+    "O": "ubesdelight:pie_crust",
+    "m": [
+      "minecraft:milk_bucket",
+      "ubesdelight:milk_bottle"
+    ],
+    "s": "minecraft:sweet_berries"
+  }
+}

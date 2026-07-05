@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:rice",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "ubesdelight:rice_panicle",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "category": "misc",
+  "result": "minecraft:book",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:paper",
+      "amount": 3
+    },
+    {
+      "item": "ubesdelight:canvas",
+      "amount": 1
+    }
+  ]
+}

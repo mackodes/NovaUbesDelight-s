@@ -1,0 +1,15 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:cod_roll",
+  "amount": 2,
+  "ingredients": [
+    {
+      "item": "ubesdelight:cod_slice",
+      "amount": 2
+    },
+    {
+      "item": "ubesdelight:cooked_rice",
+      "amount": 1
+    }
+  ]
+}

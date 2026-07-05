@@ -1,0 +1,34 @@
+{
+    "time":  200,
+    "experience":  2,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "ubesdelight:cabbage_leaf",
+                                         "ubesdelight:cabbage"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "ubesdelight:cabbage_leaf",
+                                         "ubesdelight:cabbage",
+                                         "ubesdelight:tomato",
+                                         "ubesdelight:onion",
+                                         "minecraft:carrot",
+                                         "minecraft:beetroot"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lemongrass",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lumpia_wrapper",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:lumpia",
+    "amount":  1
+}

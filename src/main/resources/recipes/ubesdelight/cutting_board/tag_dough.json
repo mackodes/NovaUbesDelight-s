@@ -1,0 +1,16 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:wheat_dough"
+    }
+  ],
+  "result": [
+    {
+      "item": "ubesdelight:raw_pasta"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

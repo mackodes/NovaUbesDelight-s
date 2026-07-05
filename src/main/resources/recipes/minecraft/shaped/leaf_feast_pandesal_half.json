@@ -1,0 +1,13 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_pandesal_half",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:pandesal",
+                        "B":  "#minecraft:leaves"
+                    }
+}

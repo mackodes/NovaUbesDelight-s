@@ -1,0 +1,12 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:sweet_berry_cheesecake",
+  "amount": 1,
+  "shape": [
+    "##",
+    "##"
+  ],
+  "ingredients": {
+    "#": "ubesdelight:sweet_berry_cheesecake_slice"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "time": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "ubesdelight:rice",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:cooked_rice"
+}

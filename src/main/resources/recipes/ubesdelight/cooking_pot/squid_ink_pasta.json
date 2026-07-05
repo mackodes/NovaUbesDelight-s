@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:cod",
+		"ubesdelight:cod_slice",
+		"minecraft:salmon",
+		"ubesdelight:salmon_slice",
+		"minecraft:tropical_fish"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:tomato",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:ink_sac",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:squid_ink_pasta"
+}

@@ -1,0 +1,18 @@
+{
+    "type":  "ubesdelight:cutting_board",
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:garlic",
+                            "amount":  1
+                        }
+                    ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:garlic_chop",
+                       "count":  2
+                   }
+               ],
+    "tool":  {
+                 "tag":  "forge:tools/knives"
+             }
+}

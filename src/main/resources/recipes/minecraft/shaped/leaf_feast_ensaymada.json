@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_ensaymada",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "AAA",
+                  "BBB"
+              ],
+    "ingredients":  {
+                        "A":  "ubesdelight:ensaymada",
+                        "B":  "#minecraft:leaves"
+                    }
+}

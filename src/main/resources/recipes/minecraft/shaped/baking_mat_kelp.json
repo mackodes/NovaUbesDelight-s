@@ -1,0 +1,14 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:baking_mat_kelp",
+    "amount":  1,
+    "shape":  [
+                  "AAA",
+                  "ABA",
+                  "AAA"
+              ],
+    "ingredients":  {
+                        "A":  "minecraft:dried_kelp",
+                        "B":  "minecraft:honeycomb"
+                    }
+}

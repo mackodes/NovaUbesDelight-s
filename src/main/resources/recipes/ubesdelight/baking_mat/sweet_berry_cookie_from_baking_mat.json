@@ -1,0 +1,31 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:sweet_berries"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        },
+                        {
+                            "item":  "minecraft:wheat"
+                        }
+                    ],
+    "processing_stages":  [
+
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:sweet_berry_cookie",
+                       "count":  8
+                   },
+                   {
+                       "item":  "ubesdelight:sweet_berry_cookie",
+                       "count":  4,
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

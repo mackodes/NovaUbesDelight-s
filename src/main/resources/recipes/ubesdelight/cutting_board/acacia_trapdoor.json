@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:acacia_trapdoor"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:acacia_planks"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

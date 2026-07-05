@@ -1,0 +1,36 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:kinilaw",
+    "amount":  1,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "minecraft:cod",
+                                         "minecraft:salmon",
+                                         "minecraft:tropical_fish",
+                                         "minecraft:pufferfish"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:onion",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:garlic",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:ginger",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:lemongrass",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:bowl",
+                            "amount":  1
+                        }
+                    ]
+}

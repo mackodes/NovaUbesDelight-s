@@ -1,0 +1,14 @@
+{
+    "category":  "equipment",
+    "result":  "ubesdelight:rolling_pin_diamond",
+    "amount":  1,
+    "shape":  [
+                  "  A",
+                  " B ",
+                  "A  "
+              ],
+    "ingredients":  {
+                        "A":  "minecraft:stick",
+                        "B":  "minecraft:diamond"
+                    }
+}

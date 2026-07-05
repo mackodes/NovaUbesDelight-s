@@ -1,0 +1,11 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:canvas_rug",
+  "amount": 2,
+  "ingredients": [
+    {
+      "item": "ubesdelight:canvas",
+      "amount": 1
+    }
+  ]
+}

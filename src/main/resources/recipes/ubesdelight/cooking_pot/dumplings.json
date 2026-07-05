@@ -1,0 +1,34 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "ubesdelight:wheat_dough",
+      "amount": 1
+    },
+    {
+      "item": [
+		"ubesdelight:cabbage",
+		"ubesdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:onion",
+      "amount": 1
+    },
+    {
+      "item": [
+        "minecraft:chicken",
+		"ubesdelight:chicken_cuts",
+        "minecraft:porkchop",
+		"ubesdelight:bacon",
+        "minecraft:beef",
+		"ubesdelight:minced_beef",
+        "minecraft:brown_mushroom"
+      ],
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:dumplings"
+}

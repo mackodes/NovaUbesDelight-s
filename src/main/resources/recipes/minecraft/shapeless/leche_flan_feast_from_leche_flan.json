@@ -1,0 +1,11 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leche_flan_feast",
+    "amount":  1,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:leche_flan",
+                            "amount":  5
+                        }
+                    ]
+}

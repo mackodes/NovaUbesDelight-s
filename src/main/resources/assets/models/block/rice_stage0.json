@@ -1,0 +1,7 @@
+{
+  "parent": "ubesdelight:block/crop_cross",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "ubesdelight:block/rice_stage0"
+  }
+}

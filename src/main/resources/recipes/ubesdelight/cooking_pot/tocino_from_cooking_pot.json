@@ -1,0 +1,28 @@
+{
+    "time":  200,
+    "experience":  2,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:porkchop",
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:sugar",
+                                         "minecraft:honey_bottle",
+                                         "ubesdelight:sugar_brown"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:ginger",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:beetroot",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:tocino",
+    "amount":  1
+}

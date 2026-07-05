@@ -1,0 +1,32 @@
+{
+    "time":  200,
+    "experience":  1,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:ube",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:leche_flan",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:condensed_milk_bottle",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:sweet_berries",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:glow_berries",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:melon_slice",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:halo_halo",
+    "amount":  1
+}

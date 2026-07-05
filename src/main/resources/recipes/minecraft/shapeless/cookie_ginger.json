@@ -1,0 +1,19 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:cookie_ginger",
+    "amount":  8,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:ginger",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:wheat",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "minecraft:wheat",
+                            "amount":  1
+                        }
+                    ]
+}

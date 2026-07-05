@@ -1,0 +1,25 @@
+{
+    "time":  200,
+    "experience":  3,
+    "ingredients":  [
+                        {
+                            "item":  [
+                                         "minecraft:cod",
+                                         "minecraft:salmon",
+                                         "minecraft:tropical_fish",
+                                         "minecraft:pufferfish"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:sinangag",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:fried_egg",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:bangsilog",
+    "amount":  1
+}

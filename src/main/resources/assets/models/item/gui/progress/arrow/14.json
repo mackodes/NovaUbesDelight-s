@@ -1,0 +1,6 @@
+{
+  "parent": "ubesdelight:item/gui22px",
+  "textures": {
+    "layer0": "ubesdelight:item/gui/progress/arrow/14"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "amount": 1
+    },
+    {
+      "item": [
+        "minecraft:chicken",
+        "ubesdelight:chicken_cuts",
+        "minecraft:mutton",
+        "ubesdelight:mutton_chops",
+        "minecraft:rabbit"
+      ],
+      "amount": 1
+    },
+    {
+      "item": "ubesdelight:rice",
+      "amount": 1
+    }
+  ],
+  "result": "ubesdelight:dog_food"
+}

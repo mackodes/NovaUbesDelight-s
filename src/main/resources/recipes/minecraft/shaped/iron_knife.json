@@ -1,0 +1,13 @@
+{
+  "category": "equipment",
+  "result": "ubesdelight:iron_knife",
+  "amount": 1,
+  "shape": [
+    "m",
+    "s"
+  ],
+  "ingredients": {
+    "m": "minecraft:iron_ingot",
+    "s": "minecraft:stick"
+  }
+}

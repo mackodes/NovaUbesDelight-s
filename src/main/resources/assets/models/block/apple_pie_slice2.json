@@ -1,0 +1,10 @@
+{
+  "parent": "ubesdelight:block/pie_slice2",
+  "textures": {
+    "particle": "ubesdelight:block/apple_pie_top",
+    "bottom": "ubesdelight:block/pie_bottom",
+    "inner": "ubesdelight:block/apple_pie_inner",
+    "side": "ubesdelight:block/pie_side",
+    "top": "ubesdelight:block/apple_pie_top"
+  }
+}

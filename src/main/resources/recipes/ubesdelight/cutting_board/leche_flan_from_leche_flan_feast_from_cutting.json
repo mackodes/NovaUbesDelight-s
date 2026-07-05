@@ -1,0 +1,18 @@
+{
+    "type":  "ubesdelight:cutting_board",
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:leche_flan_feast",
+                            "amount":  1
+                        }
+                    ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:leche_flan",
+                       "count":  5
+                   }
+               ],
+    "tool":  {
+                 "tag":  "forge:tools/knives"
+             }
+}

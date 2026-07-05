@@ -1,0 +1,11 @@
+{
+  "category": "building",
+  "result": "ubesdelight:tatami",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "ubesdelight:full_tatami_mat",
+      "amount": 2
+    }
+  ]
+}

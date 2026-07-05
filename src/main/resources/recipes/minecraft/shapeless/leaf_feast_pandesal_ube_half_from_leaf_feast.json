@@ -1,0 +1,15 @@
+{
+    "category":  "misc",
+    "result":  "ubesdelight:leaf_feast_pandesal_ube_half",
+    "amount":  1,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:pandesal_ube",
+                            "amount":  3
+                        },
+                        {
+                            "item":  "ubesdelight:leaf_feast",
+                            "amount":  1
+                        }
+                    ]
+}

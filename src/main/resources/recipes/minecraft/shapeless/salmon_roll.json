@@ -1,0 +1,15 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:salmon_roll",
+  "amount": 2,
+  "ingredients": [
+    {
+      "item": "ubesdelight:salmon_slice",
+      "amount": 2
+    },
+    {
+      "item": "ubesdelight:cooked_rice",
+      "amount": 1
+    }
+  ]
+}

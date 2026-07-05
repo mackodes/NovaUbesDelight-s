@@ -1,0 +1,19 @@
+{
+  "category": "misc",
+  "result": "minecraft:cake",
+  "amount": 1,
+  "shape": [
+    "mmm",
+    "ses",
+    "www"
+  ],
+  "ingredients": {
+    "e":  "minecraft:egg",
+    "m": [
+      "minecraft:milk_bucket",
+      "ubesdelight:milk_bottle"
+    ],
+    "s": "minecraft:sugar",
+    "w": "minecraft:wheat"
+  }
+}

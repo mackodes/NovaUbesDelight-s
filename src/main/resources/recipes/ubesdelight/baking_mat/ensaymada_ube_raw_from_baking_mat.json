@@ -1,0 +1,55 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "items":  [
+                                          "ubesdelight:wheat_dough"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:sugar",
+                                          "minecraft:honey_bottle",
+                                          "ubesdelight:sugar_brown"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "minecraft:milk_bucket",
+                                          "ubesdelight:milk_bottle"
+                                      ]
+                        },
+                        {
+                            "items":  [
+                                          "ubesdelight:ube"
+                                      ]
+                        }
+                    ],
+    "processing_stages":  [
+                              {
+                                  "item":  "ubesdelight:ensaymada_ube_stage0"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_ube_stage1"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_ube_stage2"
+                              },
+                              {
+                                  "item":  "ubesdelight:ensaymada_ube_stage3"
+                              }
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:ensaymada_ube_raw",
+                       "count":  2
+                   },
+                   {
+                       "item":  "ubesdelight:ensaymada_ube_raw",
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

@@ -1,0 +1,9 @@
+{
+  "category": "food",
+  "result": "ubesdelight:beef_patty",
+  "experience": 0.35,
+  "time": 100,
+  "input": [
+    "ubesdelight:minced_beef"
+  ]
+}

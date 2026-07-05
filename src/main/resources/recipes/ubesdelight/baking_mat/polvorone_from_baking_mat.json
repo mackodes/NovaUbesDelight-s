@@ -1,0 +1,42 @@
+{
+    "type":  "ubesdelight:baking_mat",
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:raw_polvorone"
+                        },
+                        {
+                            "item":  "ubesdelight:raw_polvorone"
+                        },
+                        {
+                            "item":  "ubesdelight:raw_polvorone"
+                        },
+                        {
+                            "item":  "ubesdelight:raw_polvorone"
+                        }
+                    ],
+    "processing_stages":  [
+                              {
+                                  "item":  "ubesdelight:polvorone_stage0"
+                              },
+                              {
+                                  "item":  "ubesdelight:polvorone_stage1"
+                              },
+                              {
+                                  "item":  "ubesdelight:polvorone_stage2"
+                              }
+                          ],
+    "result":  [
+                   {
+                       "item":  "ubesdelight:polvorone",
+                       "count":  4
+                   },
+                   {
+                       "item":  "ubesdelight:polvorone",
+                       "count":  2,
+                       "chance":  0.25
+                   }
+               ],
+    "tool":  {
+                 "tag":  "ubesdelight:tools/rolling_pins"
+             }
+}

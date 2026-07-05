@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_trapdoor"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:oak_planks"
+    }
+  ],
+  "tool": {
+    "type": "ubesdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

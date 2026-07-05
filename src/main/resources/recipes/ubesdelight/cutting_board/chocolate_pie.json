@@ -1,0 +1,17 @@
+{
+  "type": "ubesdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "ubesdelight:chocolate_pie"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "ubesdelight:chocolate_pie_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

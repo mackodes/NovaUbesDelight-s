@@ -1,0 +1,36 @@
+{
+    "time":  200,
+    "experience":  1,
+    "ingredients":  [
+                        {
+                            "item":  "ubesdelight:ube",
+                            "amount":  1
+                        },
+                        {
+                            "item":  [
+                                         "minecraft:sugar",
+                                         "minecraft:honey_bottle",
+                                         "ubesdelight:sugar_brown"
+                                     ],
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:condensed_milk_bottle",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:condensed_milk_bottle",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:condensed_milk_bottle",
+                            "amount":  1
+                        },
+                        {
+                            "item":  "ubesdelight:condensed_milk_bottle",
+                            "amount":  1
+                        }
+                    ],
+    "result":  "ubesdelight:milk_tea_ube",
+    "amount":  4
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ubesdelight:block/straw_bale_end",
+    "side": "ubesdelight:block/straw_bale_side"
+  }
+}

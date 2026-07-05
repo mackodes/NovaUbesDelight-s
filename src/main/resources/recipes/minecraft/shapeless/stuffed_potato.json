@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": "ubesdelight:stuffed_potato",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:baked_potato",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:cooked_beef",
+		"ubesdelight:beef_patty"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:milk_bucket",
+		"ubesdelight:milk_bottle"
+	  ],
+      "amount": 1
+    }
+  ]
+}
