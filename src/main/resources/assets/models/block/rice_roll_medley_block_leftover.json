@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"tray_top": "nullblank-kccustom:block/tray_top",
-		"particle": "nullblank-kccustom:block/tray_top",
-		"tray_bottom": "nullblank-kccustom:block/tray_bottom"
+		"tray_top": "nullb-farmersdelight:block/tray_top",
+		"particle": "nullb-farmersdelight:block/tray_top",
+		"tray_bottom": "nullb-farmersdelight:block/tray_bottom"
 	},
 	"elements": [
 		{

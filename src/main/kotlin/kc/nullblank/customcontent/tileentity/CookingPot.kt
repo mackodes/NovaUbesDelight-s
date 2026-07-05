@@ -117,7 +117,7 @@ class CookingPot(
         
         val self = drop[0]
         if (mealStorageInventory.isEmpty) {
-            val lore = Component.translatable("nullblank-kccustom.tooltip.cooking_pot.empty")
+            val lore = Component.translatable("nullb-farmersdelight.tooltip.cooking_pot.empty")
                 .color(NamedTextColor.GRAY)
                 .decoration(TextDecoration.ITALIC, false)
             self.lore(listOf(lore))
@@ -125,12 +125,12 @@ class CookingPot(
         else {
             val storedStack = mealStorageInventory[0]!!
             val holdComponent = if (storedStack.amount != 1) {
-                Component.translatable("nullblank-kccustom.tooltip.cooking_pot.many_servings",
+                Component.translatable("nullb-farmersdelight.tooltip.cooking_pot.many_servings",
                     Component.text("${storedStack.amount}")
                 )
             }
             else {
-                Component.translatable("nullblank-kccustom.tooltip.cooking_pot.single_serving")
+                Component.translatable("nullb-farmersdelight.tooltip.cooking_pot.single_serving")
             }
             .color(NamedTextColor.GRAY)
             .decoration(TextDecoration.ITALIC, false)
@@ -261,7 +261,7 @@ class CookingPot(
         newStack.setItemMeta(meta)
         val container = mealContainerStack
         if (!container.isEmpty) {
-            val servedOnComponent = Component.translatable("nullblank-kccustom.container.cooking_pot.served_on", Component.translatable(container.translationKey()))
+            val servedOnComponent = Component.translatable("nullb-farmersdelight.container.cooking_pot.served_on", Component.translatable(container.translationKey()))
             val lore = servedOnComponent
                 .append(Component.text(" "))
                 .color(NamedTextColor.GRAY)
@@ -422,7 +422,7 @@ class CookingPot(
     @TileEntityMenuClass
     private inner class CookingPotMenu : GlobalTileEntityMenu(GuiTextures.COOKING_POT) {
         override fun getTitle(): Component {
-            return texture?.getTitle(Component.text("    ").append(Component.translatable("nullblank-kccustom.container.cooking_pot"))) ?: Component.text("    ").append(block.name)
+            return texture?.getTitle(Component.text("    ").append(Component.translatable("nullb-farmersdelight.container.cooking_pot"))) ?: Component.text("    ").append(block.name)
         }
         
         private inner class HeatedInfoItem : AbstractItem() {

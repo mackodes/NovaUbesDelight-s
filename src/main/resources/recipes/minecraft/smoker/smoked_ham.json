@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:smoked_ham",
+  "result": "nullb-farmersdelight:smoked_ham",
   "experience": 0.35,
   "time": 200,
   "input": [
-    "nullblank-kccustom:ham"
+    "nullb-farmersdelight:ham"
   ]
 }

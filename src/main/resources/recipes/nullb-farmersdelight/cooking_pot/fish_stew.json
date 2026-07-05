@@ -1,0 +1,25 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:cod",
+		"nullb-farmersdelight:cod_slice",
+		"minecraft:salmon",
+		"nullb-farmersdelight:salmon_slice",
+		"minecraft:tropical_fish"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:tomato_sauce",
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:onion",
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:fish_stew"
+}

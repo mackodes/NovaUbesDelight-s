@@ -1,6 +1,6 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:rice_bag",
+  "result": "nullb-farmersdelight:rice_bag",
   "amount": 1,
   "shape": [
     "###",
@@ -8,6 +8,6 @@
     "###"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:rice"
+    "#": "nullb-farmersdelight:rice"
   }
 }

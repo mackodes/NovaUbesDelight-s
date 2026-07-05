@@ -1,8 +1,8 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:tomato",
+  "result": "nullb-farmersdelight:tomato",
   "amount": 9,
   "ingredients": {
-    "nullblank-kccustom:tomato_crate": 1
+    "nullb-farmersdelight:tomato_crate": 1
   }
 }

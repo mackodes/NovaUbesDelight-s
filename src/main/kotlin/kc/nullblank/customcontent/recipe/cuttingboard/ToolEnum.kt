@@ -29,7 +29,7 @@ enum class ToolType {
     
     companion object {
         fun fromString(value: String): ToolType = when (value) {
-            "nullblank-kccustom:tool_action" -> FARMERS_DELIGHT_TOOL_ACTION
+            "nullb-farmersdelight:tool_action" -> FARMERS_DELIGHT_TOOL_ACTION
             else -> OTHER
         }
     }

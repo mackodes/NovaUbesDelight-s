@@ -1,0 +1,38 @@
+{
+  "time": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": [
+		"nullb-farmersdelight:cabbage",
+		"nullb-farmersdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:porkchop",
+		"nullb-farmersdelight:bacon",
+		"minecraft:cod",
+		"nullb-farmersdelight:cod_slice",
+		"minecraft:salmon",
+		"nullb-farmersdelight:salmon_slice",
+		"minecraft:tropical_fish",
+		"minecraft:chicken",
+		"nullb-farmersdelight:chicken_cuts",
+		"minecraft:beef",
+		"nullb-farmersdelight:minced_beef",
+		"minecraft:mutton",
+		"nullb-farmersdelight:mutton_chops",
+		"minecraft:egg",
+		"minecraft:brown_mushroom",
+		"minecraft:red_mushroom",
+		"minecraft:carrot",
+		"minecraft:potato",
+		"minecraft:beetroot"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:cabbage_rolls"
+}

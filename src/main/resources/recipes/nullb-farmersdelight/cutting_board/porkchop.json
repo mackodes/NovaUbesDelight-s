@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:porkchop"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "nullb-farmersdelight:bacon"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

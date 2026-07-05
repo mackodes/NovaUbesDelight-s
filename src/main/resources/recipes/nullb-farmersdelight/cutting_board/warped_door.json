@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:warped_door"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:warped_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

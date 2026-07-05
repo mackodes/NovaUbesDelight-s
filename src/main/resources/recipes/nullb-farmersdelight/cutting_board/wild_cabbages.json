@@ -1,0 +1,21 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wild_cabbages"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullb-farmersdelight:cabbage_seeds"
+    },
+    {
+      "chance": 0.5,
+      "count": 2,
+      "item": "minecraft:yellow_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

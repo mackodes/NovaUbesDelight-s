@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "nullblank-kccustom:item/golden_knife"
+    "layer0": "nullb-farmersdelight:item/golden_knife"
   }
 }

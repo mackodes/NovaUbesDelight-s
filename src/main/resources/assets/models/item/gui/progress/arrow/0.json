@@ -1,6 +1,6 @@
 {
-  "parent": "nullblank-kccustom:item/gui22px",
+  "parent": "nullb-farmersdelight:item/gui22px",
   "textures": {
-    "layer0": "nullblank-kccustom:item/gui/progress/arrow/0"
+    "layer0": "nullb-farmersdelight:item/gui/progress/arrow/0"
   }
 }

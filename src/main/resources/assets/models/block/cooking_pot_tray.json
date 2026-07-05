@@ -3,13 +3,13 @@
   "render_type": "minecraft:cutout",
   "parent": "block/block",
   "textures": {
-    "top": "nullblank-kccustom:block/cooking_pot_top",
-    "particle": "nullblank-kccustom:block/cooking_pot_side",
-    "side": "nullblank-kccustom:block/cooking_pot_side",
-    "parts": "nullblank-kccustom:block/cooking_pot_parts",
-    "bottom": "nullblank-kccustom:block/cooking_pot_bottom",
-    "tray_top": "nullblank-kccustom:block/cooking_pot_tray_top",
-    "tray_side": "nullblank-kccustom:block/cooking_pot_tray_side"
+    "top": "nullb-farmersdelight:block/cooking_pot_top",
+    "particle": "nullb-farmersdelight:block/cooking_pot_side",
+    "side": "nullb-farmersdelight:block/cooking_pot_side",
+    "parts": "nullb-farmersdelight:block/cooking_pot_parts",
+    "bottom": "nullb-farmersdelight:block/cooking_pot_bottom",
+    "tray_top": "nullb-farmersdelight:block/cooking_pot_tray_top",
+    "tray_side": "nullb-farmersdelight:block/cooking_pot_tray_side"
   },
   "elements": [
     {

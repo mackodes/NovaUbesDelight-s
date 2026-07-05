@@ -1,0 +1,19 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wild_beetroots"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:beetroot_seeds"
+    },
+    {
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

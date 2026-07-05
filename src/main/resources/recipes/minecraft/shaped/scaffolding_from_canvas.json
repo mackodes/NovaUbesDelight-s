@@ -8,7 +8,7 @@
     "b b"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:canvas",
+    "#": "nullb-farmersdelight:canvas",
     "b": "minecraft:bamboo"
   }
 }

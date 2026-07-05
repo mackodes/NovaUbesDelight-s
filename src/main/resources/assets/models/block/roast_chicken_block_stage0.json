@@ -3,11 +3,11 @@
   "render_type": "minecraft:cutout",
   "parent": "block/block",
   "textures": {
-    "particle": "nullblank-kccustom:block/roast_chicken_body",
-    "body": "nullblank-kccustom:block/roast_chicken_body",
-    "gibs": "nullblank-kccustom:block/roast_chicken_gibs",
-    "tray_bottom": "nullblank-kccustom:block/tray_bottom",
-    "tray_top": "nullblank-kccustom:block/tray_top_veggies"
+    "particle": "nullb-farmersdelight:block/roast_chicken_body",
+    "body": "nullb-farmersdelight:block/roast_chicken_body",
+    "gibs": "nullb-farmersdelight:block/roast_chicken_gibs",
+    "tray_bottom": "nullb-farmersdelight:block/tray_bottom",
+    "tray_top": "nullb-farmersdelight:block/tray_top_veggies"
   },
   "elements": [
     {

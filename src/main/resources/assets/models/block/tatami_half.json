@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "nullblank-kccustom:block/tatami_mat_half"
+    "all": "nullb-farmersdelight:block/tatami_mat_half"
   }
 }

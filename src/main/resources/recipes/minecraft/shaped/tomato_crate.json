@@ -1,6 +1,6 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:tomato_crate",
+  "result": "nullb-farmersdelight:tomato_crate",
   "amount": 1,
   "shape": [
     "###",
@@ -8,6 +8,6 @@
     "###"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:tomato"
+    "#": "nullb-farmersdelight:tomato"
   }
 }

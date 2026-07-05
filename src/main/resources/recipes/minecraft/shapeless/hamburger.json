@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:hamburger",
+  "result": "nullb-farmersdelight:hamburger",
   "amount": 1,
   "ingredients": [
     {
@@ -8,22 +8,22 @@
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:beef_patty",
+      "item": "nullb-farmersdelight:beef_patty",
       "amount": 1
     },
     {
       "item": [
-        "nullblank-kccustom:cabbage",
-        "nullblank-kccustom:cabbage_leaf"
+        "nullb-farmersdelight:cabbage",
+        "nullb-farmersdelight:cabbage_leaf"
 	  ],
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:tomato",
+      "item": "nullb-farmersdelight:tomato",
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:onion",
+      "item": "nullb-farmersdelight:onion",
       "amount": 1
     }
   ]

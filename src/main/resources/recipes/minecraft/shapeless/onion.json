@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:onion",
+  "result": "nullb-farmersdelight:onion",
   "amount": 9,
   "ingredients": [
     {
-      "item": "nullblank-kccustom:onion_crate",
+      "item": "nullb-farmersdelight:onion_crate",
       "amount": 1
     }
   ]

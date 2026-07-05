@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "nullblank-kccustom:block/wild_carrots"
+    "cross": "nullb-farmersdelight:block/wild_carrots"
   }
 }

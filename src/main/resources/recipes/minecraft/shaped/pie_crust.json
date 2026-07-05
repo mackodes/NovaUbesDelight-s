@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:pie_crust",
+  "result": "nullb-farmersdelight:pie_crust",
   "amount": 1,
   "shape": [
     "wMw",
@@ -9,7 +9,7 @@
   "ingredients": {
     "M": [
       "minecraft:milk_bucket",
-      "nullblank-kccustom:milk_bottle"
+      "nullb-farmersdelight:milk_bottle"
     ],
     "w": "minecraft:wheat"
   }

@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "bottom": "nullblank-kccustom:block/crate_bottom",
-    "side": "nullblank-kccustom:block/cabbage_crate_side",
-    "top": "nullblank-kccustom:block/cabbage_crate_top"
+    "bottom": "nullb-farmersdelight:block/crate_bottom",
+    "side": "nullb-farmersdelight:block/cabbage_crate_side",
+    "top": "nullb-farmersdelight:block/cabbage_crate_top"
   }
 }

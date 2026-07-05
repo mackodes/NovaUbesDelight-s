@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:kelp_roll",
+  "result": "nullb-farmersdelight:kelp_roll",
   "amount": 1,
   "shape": [
     "RXR",
@@ -8,7 +8,7 @@
   ],
   "ingredients": {
     "#": "minecraft:dried_kelp",
-    "R": "nullblank-kccustom:cooked_rice",
+    "R": "nullb-farmersdelight:cooked_rice",
     "X": "minecraft:carrot"
   }
 }

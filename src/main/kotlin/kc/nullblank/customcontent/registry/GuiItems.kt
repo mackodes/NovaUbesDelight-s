@@ -8,9 +8,9 @@ import xyz.xenondevs.nova.world.item.NovaItem
 @Suppress("unused")
 @Init(stage = InitStage.PRE_PACK)
 object GuiItems {
-    val COOKING_POT_HEATED = guiItem("cooking_pot_heated", "nullblank-kccustom.container.cooking_pot.heated")
+    val COOKING_POT_HEATED = guiItem("cooking_pot_heated", "nullb-farmersdelight.container.cooking_pot.heated")
     val COOKING_POT_NOT_HEATED = item("gui/opaque/cooking_pot_not_heat") {
-        localizedName("nullblank-kccustom.container.cooking_pot.not_heated")
+        localizedName("nullb-farmersdelight.container.cooking_pot.not_heated")
         hidden(true)
         modelDefinition {
             model = buildModel {

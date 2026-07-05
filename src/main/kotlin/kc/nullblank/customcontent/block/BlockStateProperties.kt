@@ -6,14 +6,14 @@ import xyz.xenondevs.nova.world.block.state.property.impl.EnumProperty
 import xyz.xenondevs.nova.world.block.state.property.impl.IntProperty
 
 object BlockStateProperties {
-    val AGE = IntProperty(Key.key("nullblank-kccustom","age"))
-    val MAX_AGE = IntProperty(Key.key("nullblank-kccustom", "max_age"))
-    val BUDDING_AGE = IntProperty(Key.key("nullblank-kccustom", "budding_age"))
-    val HEATED = BooleanProperty(Key.key("nullblank-kccustom", "heated"))
-    val SUPPORT = EnumProperty<CookingPotSupport>(Key.key("nullblank-kccustom", "support"))
-    val PAIRED = BooleanProperty(Key.key("nullblank-kccustom", "paired"))
-    val BITES = IntProperty(Key.key("nullblank-kccustom", "bites"))
-    val SERVINGS = IntProperty(Key.key("nullblank-kccustom", "servings"))
+    val AGE = IntProperty(Key.key("nullb-farmersdelight","age"))
+    val MAX_AGE = IntProperty(Key.key("nullb-farmersdelight", "max_age"))
+    val BUDDING_AGE = IntProperty(Key.key("nullb-farmersdelight", "budding_age"))
+    val HEATED = BooleanProperty(Key.key("nullb-farmersdelight", "heated"))
+    val SUPPORT = EnumProperty<CookingPotSupport>(Key.key("nullb-farmersdelight", "support"))
+    val PAIRED = BooleanProperty(Key.key("nullb-farmersdelight", "paired"))
+    val BITES = IntProperty(Key.key("nullb-farmersdelight", "bites"))
+    val SERVINGS = IntProperty(Key.key("nullb-farmersdelight", "servings"))
 }
 
 object ScopedBlockStateProperties {

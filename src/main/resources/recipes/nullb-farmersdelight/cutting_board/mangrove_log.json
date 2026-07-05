@@ -1,0 +1,21 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_log"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:stripped_mangrove_log"
+    },
+    {
+      "item": "nullb-farmersdelight:tree_bark"
+    }
+  ],
+  "sound": "minecraft:item.axe.strip",
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_strip"
+  }
+}

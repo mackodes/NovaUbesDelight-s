@@ -1,0 +1,19 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:rice_panicle"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullb-farmersdelight:rice"
+    },
+    {
+      "item": "nullb-farmersdelight:straw"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

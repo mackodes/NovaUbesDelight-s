@@ -17,6 +17,6 @@ object WailaToolIconProvider : WailaToolIconProvider {
             }
             else -> null
         } ?: return null
-        return Key.key("nullblank-kccustom","item/$name")
+        return Key.key("nullb-farmersdelight","item/$name")
     }
 }

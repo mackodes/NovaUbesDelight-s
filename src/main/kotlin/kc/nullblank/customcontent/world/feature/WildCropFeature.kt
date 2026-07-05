@@ -10,7 +10,7 @@ import xyz.xenondevs.nova.world.generation.ExperimentalWorldGen
 import xyz.xenondevs.nova.world.generation.FeatureType
 import kotlin.jvm.optionals.getOrNull
 
-//SOURCE: https://github.com/vectorwing/nullblank-kccustom/blob/1.21/src/main/java/vectorwing/nullblank-kccustom/common/world/feature/WildCropFeature.java
+//SOURCE: https://github.com/vectorwing/nullb-farmersdelight/blob/1.21/src/main/java/vectorwing/nullb-farmersdelight/common/world/feature/WildCropFeature.java
 @OptIn(ExperimentalWorldGen::class)
 object WildCropFeature : FeatureType<WildCropConfiguration>(WildCropConfiguration.CODEC) {
     

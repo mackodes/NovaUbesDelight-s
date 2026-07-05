@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "render_type": "minecraft:cutout",
   "textures": {
-    "all": "nullblank-kccustom:block/rope",
-    "particle": "nullblank-kccustom:block/rope"
+    "all": "nullb-farmersdelight:block/rope",
+    "particle": "nullb-farmersdelight:block/rope"
   },
   "elements": [
     {

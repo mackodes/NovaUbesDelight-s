@@ -1,6 +1,6 @@
 # Tools Options
 tool_level: minecraft:netherite
-tool_category: nullblank-kccustom:knife
+tool_category: nullb-farmersdelight:knife
 break_speed: 1.5
 attack_damage: 5.5
 attack_speed: 2.0

@@ -1,6 +1,6 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:straw_bale",
+  "result": "nullb-farmersdelight:straw_bale",
   "amount": 1,
   "shape": [
     "###",
@@ -8,6 +8,6 @@
     "###"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:straw"
+    "#": "nullb-farmersdelight:straw"
   }
 }

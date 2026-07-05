@@ -2,10 +2,10 @@
   "credit": "Made with Blockbench",
   "parent": "block/block",
   "textures": {
-    "particle": "nullblank-kccustom:block/tray_rice_berry_leftover",
-    "bone": "nullblank-kccustom:block/honey_glazed_ham_bone",
-    "tray_top": "nullblank-kccustom:block/tray_rice_berry_leftover",
-    "tray_side": "nullblank-kccustom:block/tray_bottom"
+    "particle": "nullb-farmersdelight:block/tray_rice_berry_leftover",
+    "bone": "nullb-farmersdelight:block/honey_glazed_ham_bone",
+    "tray_top": "nullb-farmersdelight:block/tray_rice_berry_leftover",
+    "tray_side": "nullb-farmersdelight:block/tray_bottom"
   },
   "elements": [
     {

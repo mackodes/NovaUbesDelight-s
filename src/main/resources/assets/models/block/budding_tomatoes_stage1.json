@@ -1,7 +1,7 @@
 {
-  "parent": "nullblank-kccustom:block/crop_cross",
+  "parent": "nullb-farmersdelight:block/crop_cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "nullblank-kccustom:block/budding_tomatoes_stage1"
+    "cross": "nullb-farmersdelight:block/budding_tomatoes_stage1"
   }
 }

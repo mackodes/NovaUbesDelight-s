@@ -136,7 +136,7 @@ object Items {
     val CABBAGE = registerItem("cabbage", Consumable())
     val TOMATO = registerItem("tomato", Consumable())
     val ONION = item(Blocks.ONION_CROP, "onion") {
-        name(Component.translatable("item.nullblank-kccustom.onion"))
+        name(Component.translatable("item.nullb-farmersdelight.onion"))
         behaviors(Consumable())
         modelDefinition {
             model = buildModel {
@@ -146,7 +146,7 @@ object Items {
     }
     val RICE_PANICLE = registerItem("rice_panicle")
     val RICE = item(Blocks.RICE_CROP, "rice") {
-        name(Component.translatable("item.nullblank-kccustom.rice"))
+        name(Component.translatable("item.nullb-farmersdelight.rice"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/rice")
@@ -154,7 +154,7 @@ object Items {
         }
     }
     val CABBAGE_SEEDS = item(Blocks.CABBAGES_CROP, "cabbage_seeds") {
-        name(Component.translatable("item.nullblank-kccustom.cabbage_seeds"))
+        name(Component.translatable("item.nullb-farmersdelight.cabbage_seeds"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/cabbage_seeds")
@@ -162,7 +162,7 @@ object Items {
         }
     }
     val TOMATO_SEEDS = item(Blocks.TOMATOES_CROP, "tomato_seeds") {
-        name(Component.translatable("item.nullblank-kccustom.tomato_seeds"))
+        name(Component.translatable("item.nullb-farmersdelight.tomato_seeds"))
         modelDefinition {
             model = buildModel {
                 createLayeredModel("item/tomato_seeds")

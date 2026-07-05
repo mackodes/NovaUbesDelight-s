@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:oak_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

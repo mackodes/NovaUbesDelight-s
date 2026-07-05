@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:apple_pie"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "nullb-farmersdelight:apple_pie_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

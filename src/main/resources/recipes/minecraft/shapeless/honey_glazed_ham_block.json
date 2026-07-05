@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:honey_glazed_ham_block",
+  "result": "nullb-farmersdelight:honey_glazed_ham_block",
   "amount": 1,
   "ingredients": [
     {
@@ -12,11 +12,11 @@
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:smoked_ham",
+      "item": "nullb-farmersdelight:smoked_ham",
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:cooked_rice",
+      "item": "nullb-farmersdelight:cooked_rice",
       "amount": 2
     },
     {

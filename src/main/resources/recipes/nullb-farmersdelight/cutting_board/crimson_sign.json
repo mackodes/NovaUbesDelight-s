@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:crimson_sign"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:crimson_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

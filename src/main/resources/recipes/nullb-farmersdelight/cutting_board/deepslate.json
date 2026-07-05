@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  ],
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "pickaxe_dig"
+  }
+}

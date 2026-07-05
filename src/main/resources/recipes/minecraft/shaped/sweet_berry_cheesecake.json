@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:sweet_berry_cheesecake",
+  "result": "nullb-farmersdelight:sweet_berry_cheesecake",
   "amount": 1,
   "shape": [
     "sss",
@@ -8,10 +8,10 @@
     "mOm"
   ],
   "ingredients": {
-    "O": "nullblank-kccustom:pie_crust",
+    "O": "nullb-farmersdelight:pie_crust",
     "m": [
       "minecraft:milk_bucket",
-      "nullblank-kccustom:milk_bottle"
+      "nullb-farmersdelight:milk_bottle"
     ],
     "s": "minecraft:sweet_berries"
   }

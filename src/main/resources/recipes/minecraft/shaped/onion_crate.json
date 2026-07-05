@@ -1,6 +1,6 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:onion_crate",
+  "result": "nullb-farmersdelight:onion_crate",
   "amount": 1,
   "shape": [
     "###",
@@ -8,6 +8,6 @@
     "###"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:onion"
+    "#": "nullb-farmersdelight:onion"
   }
 }

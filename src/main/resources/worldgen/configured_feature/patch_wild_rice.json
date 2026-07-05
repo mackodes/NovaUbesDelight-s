@@ -1,5 +1,5 @@
 {
-  "type": "nullblank-kccustom:wild_crop",
+  "type": "nullb-farmersdelight:wild_crop",
   "config": {
     "primary_feature": {
       "feature": {
@@ -8,7 +8,7 @@
           "to_place": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "nullblank-kccustom:wild_rice"
+              "Name": "nullb-farmersdelight:wild_rice"
             }
           }
         }

@@ -2,11 +2,11 @@
   "credit": "Made with Blockbench",
   "parent": "minecraft:block/block",
   "textures": {
-    "particle": "nullblank-kccustom:block/tatami_mat_even",
-    "even": "nullblank-kccustom:block/tatami_mat_even",
-    "odd": "nullblank-kccustom:block/tatami_mat_odd",
-    "half": "nullblank-kccustom:block/tatami_mat_half",
-    "inner": "nullblank-kccustom:block/tatami_mat_half"
+    "particle": "nullb-farmersdelight:block/tatami_mat_even",
+    "even": "nullb-farmersdelight:block/tatami_mat_even",
+    "odd": "nullb-farmersdelight:block/tatami_mat_odd",
+    "half": "nullb-farmersdelight:block/tatami_mat_half",
+    "inner": "nullb-farmersdelight:block/tatami_mat_half"
   },
   "elements": [
     {

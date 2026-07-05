@@ -1,0 +1,15 @@
+{
+  "time": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:tomato",
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:tomato",
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:tomato_sauce"
+}

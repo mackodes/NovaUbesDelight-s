@@ -1,0 +1,29 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": [
+		"minecraft:cod",
+		"nullb-farmersdelight:cod_slice",
+		"minecraft:salmon",
+		"nullb-farmersdelight:salmon_slice",
+		"minecraft:tropical_fish"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:tomato",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:ink_sac",
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:squid_ink_pasta"
+}

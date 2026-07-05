@@ -3,9 +3,9 @@
   "render_type": "minecraft:cutout",
   "parent": "block/thin_block",
   "textures": {
-    "particle": "nullblank-kccustom:block/canvas_rug",
-    "body": "nullblank-kccustom:block/canvas_rug",
-    "extrudes": "nullblank-kccustom:block/canvas_rug_extrudes"
+    "particle": "nullb-farmersdelight:block/canvas_rug",
+    "body": "nullb-farmersdelight:block/canvas_rug",
+    "extrudes": "nullb-farmersdelight:block/canvas_rug_extrudes"
   },
   "elements": [
     {

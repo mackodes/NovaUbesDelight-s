@@ -1,0 +1,16 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wheat_dough"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullb-farmersdelight:raw_pasta"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

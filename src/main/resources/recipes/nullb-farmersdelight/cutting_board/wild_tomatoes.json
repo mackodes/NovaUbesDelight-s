@@ -1,0 +1,24 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wild_tomatoes"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullb-farmersdelight:tomato_seeds"
+    },
+    {
+      "chance": 0.2,
+      "item": "nullb-farmersdelight:tomato"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

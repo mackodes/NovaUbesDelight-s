@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:spruce_trapdoor"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:spruce_planks"
+    }
+  ],
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_dig"
+  }
+}

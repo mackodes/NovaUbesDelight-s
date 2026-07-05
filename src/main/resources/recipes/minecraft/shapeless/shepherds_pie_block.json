@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:shepherds_pie_block",
+  "result": "nullb-farmersdelight:shepherds_pie_block",
   "amount": 1,
   "ingredients": [
     {
@@ -10,19 +10,19 @@
     {
       "item": [
         "minecraft:milk_bucket",
-        "nullblank-kccustom:milk_bottle"
+        "nullb-farmersdelight:milk_bottle"
 	  ],
       "amount": 1
     },
     {
       "item": [
         "minecraft:cooked_mutton",
-        "nullblank-kccustom:cooked_mutton_chops"
+        "nullb-farmersdelight:cooked_mutton_chops"
 	  ],
       "amount": 3
     },
     {
-      "item": "nullblank-kccustom:onion",
+      "item": "nullb-farmersdelight:onion",
       "amount": 2
     },
     {

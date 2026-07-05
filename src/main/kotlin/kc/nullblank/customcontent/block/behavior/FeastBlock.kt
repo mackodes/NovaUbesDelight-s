@@ -90,7 +90,7 @@ abstract class FeastBlock(private val hasLeftovers: Boolean) : BlockBehavior {
                 pos.world.playSound(pos.location, Sound.ITEM_ARMOR_EQUIP_GENERIC, SoundCategory.BLOCKS, 1.0f, 1.0f)
                 return true
             } else {
-                player.sendMessage(Component.translatable("nullblank-kccustom.block.feast.use_container", serving.getCraftingRemainingItem().effectiveName()))
+                player.sendMessage(Component.translatable("nullb-farmersdelight.block.feast.use_container", serving.getCraftingRemainingItem().effectiveName()))
             }
         }
         return false

@@ -2,6 +2,6 @@
   "parent": "block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "nullblank-kccustom:block/rice_supporting"
+    "cross": "nullb-farmersdelight:block/rice_supporting"
   }
 }

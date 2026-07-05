@@ -2,11 +2,11 @@
   "credit": "Made with Blockbench",
   "parent": "block/block",
   "textures": {
-    "particle": "nullblank-kccustom:block/stuffed_pumpkin_bottom",
-    "bottom": "nullblank-kccustom:block/stuffed_pumpkin_bottom",
-    "details": "nullblank-kccustom:block/stuffed_pumpkin_details",
-    "side": "nullblank-kccustom:block/stuffed_pumpkin_side",
-    "top": "nullblank-kccustom:block/stuffed_pumpkin_top_eaten"
+    "particle": "nullb-farmersdelight:block/stuffed_pumpkin_bottom",
+    "bottom": "nullb-farmersdelight:block/stuffed_pumpkin_bottom",
+    "details": "nullb-farmersdelight:block/stuffed_pumpkin_details",
+    "side": "nullb-farmersdelight:block/stuffed_pumpkin_side",
+    "top": "nullb-farmersdelight:block/stuffed_pumpkin_top_eaten"
   },
   "elements": [
     {

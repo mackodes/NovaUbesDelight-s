@@ -1,8 +1,8 @@
 {
   "parent": "block/cube_bottom_top",
   "textures": {
-    "top": "nullblank-kccustom:block/rice_bale_top",
-    "side": "nullblank-kccustom:block/rice_bale_side",
-    "bottom": "nullblank-kccustom:block/rice_bale_bottom"
+    "top": "nullb-farmersdelight:block/rice_bale_top",
+    "side": "nullb-farmersdelight:block/rice_bale_side",
+    "bottom": "nullb-farmersdelight:block/rice_bale_bottom"
   }
 }

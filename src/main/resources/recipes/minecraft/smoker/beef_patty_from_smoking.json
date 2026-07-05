@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:beef_patty",
+  "result": "nullb-farmersdelight:beef_patty",
   "experience": 0.35,
   "time": 100,
   "input": [
-    "nullblank-kccustom:minced_beef"
+    "nullb-farmersdelight:minced_beef"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_column",
   "textures": {
-    "end": "nullblank-kccustom:block/straw_bale_end",
-    "side": "nullblank-kccustom:block/straw_bale_side"
+    "end": "nullb-farmersdelight:block/straw_bale_end",
+    "side": "nullb-farmersdelight:block/straw_bale_side"
   }
 }

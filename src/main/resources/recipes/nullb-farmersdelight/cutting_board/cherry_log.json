@@ -1,0 +1,21 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_log"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:stripped_cherry_log"
+    },
+    {
+      "item": "nullb-farmersdelight:tree_bark"
+    }
+  ],
+  "sound": "minecraft:item.axe.strip",
+  "tool": {
+    "type": "nullb-farmersdelight:tool_action",
+    "action": "axe_strip"
+  }
+}

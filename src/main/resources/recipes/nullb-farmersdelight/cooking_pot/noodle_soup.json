@@ -1,0 +1,26 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:fried_egg",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:dried_kelp",
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:porkchop",
+		"nullb-farmersdelight:bacon"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:noodle_soup"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:sweet_berry_cheesecake"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "nullb-farmersdelight:sweet_berry_cheesecake_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

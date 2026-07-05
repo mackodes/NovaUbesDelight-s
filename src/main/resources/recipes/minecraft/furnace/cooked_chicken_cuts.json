@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:cooked_chicken_cuts",
+  "result": "nullb-farmersdelight:cooked_chicken_cuts",
   "experience": 0.35,
   "time": 200,
   "input": [
-    "nullblank-kccustom:chicken_cuts"
+    "nullb-farmersdelight:chicken_cuts"
   ]
 }

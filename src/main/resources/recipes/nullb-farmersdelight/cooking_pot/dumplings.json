@@ -1,0 +1,34 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wheat_dough",
+      "amount": 1
+    },
+    {
+      "item": [
+		"nullb-farmersdelight:cabbage",
+		"nullb-farmersdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:onion",
+      "amount": 1
+    },
+    {
+      "item": [
+        "minecraft:chicken",
+		"nullb-farmersdelight:chicken_cuts",
+        "minecraft:porkchop",
+		"nullb-farmersdelight:bacon",
+        "minecraft:beef",
+		"nullb-farmersdelight:minced_beef",
+        "minecraft:brown_mushroom"
+      ],
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:dumplings"
+}

@@ -8,7 +8,7 @@
           "to_place": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "nullblank-kccustom:sandy_shrub"
+              "Name": "nullb-farmersdelight:sandy_shrub"
             }
           }
         }

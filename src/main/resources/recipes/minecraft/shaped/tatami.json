@@ -1,13 +1,13 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:tatami",
+  "result": "nullb-farmersdelight:tatami",
   "amount": 2,
   "shape": [
     "cs",
     "sc"
   ],
   "ingredients": {
-    "c": "nullblank-kccustom:canvas",
-    "s": "nullblank-kccustom:straw"
+    "c": "nullb-farmersdelight:canvas",
+    "s": "nullb-farmersdelight:straw"
   }
 }

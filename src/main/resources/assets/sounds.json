@@ -1,53 +1,53 @@
 {
   "block.cooking_pot.boil": {
-    "subtitle": "nullblank-kccustom.subtitles.cooking_pot.boil",
+    "subtitle": "nullb-farmersdelight.subtitles.cooking_pot.boil",
     "sounds": [
-      "nullblank-kccustom:block/cooking_pot/boil_water1",
-      "nullblank-kccustom:block/cooking_pot/boil_water2"
+      "nullb-farmersdelight:block/cooking_pot/boil_water1",
+      "nullb-farmersdelight:block/cooking_pot/boil_water2"
     ]
   },
   "block.cooking_pot.boil_soup": {
-    "subtitle": "nullblank-kccustom.subtitles.cooking_pot.boil",
+    "subtitle": "nullb-farmersdelight.subtitles.cooking_pot.boil",
     "sounds": [
-      "nullblank-kccustom:block/cooking_pot/boil_soup1",
-      "nullblank-kccustom:block/cooking_pot/boil_soup2",
-      "nullblank-kccustom:block/cooking_pot/boil_soup3"
+      "nullb-farmersdelight:block/cooking_pot/boil_soup1",
+      "nullb-farmersdelight:block/cooking_pot/boil_soup2",
+      "nullb-farmersdelight:block/cooking_pot/boil_soup3"
     ]
   },
   "block.cutting_board.knife": {
-    "subtitle": "nullblank-kccustom.subtitles.cutting_board.knife_cut",
+    "subtitle": "nullb-farmersdelight.subtitles.cutting_board.knife_cut",
     "sounds": [
-      "nullblank-kccustom:block/cutting_board/knife1",
-      "nullblank-kccustom:block/cutting_board/knife2"
+      "nullb-farmersdelight:block/cutting_board/knife1",
+      "nullb-farmersdelight:block/cutting_board/knife2"
     ]
   },
   "block.skillet.sizzle": {
-    "subtitle": "nullblank-kccustom.subtitles.skillet.sizzle",
+    "subtitle": "nullb-farmersdelight.subtitles.skillet.sizzle",
     "sounds": [
-      "nullblank-kccustom:block/skillet/sizzle1",
-      "nullblank-kccustom:block/skillet/sizzle2",
-      "nullblank-kccustom:block/skillet/sizzle3"
+      "nullb-farmersdelight:block/skillet/sizzle1",
+      "nullb-farmersdelight:block/skillet/sizzle2",
+      "nullb-farmersdelight:block/skillet/sizzle3"
     ]
   },
   "block.skillet.add_food": {
-    "subtitle": "nullblank-kccustom.subtitles.skillet.add_food",
+    "subtitle": "nullb-farmersdelight.subtitles.skillet.add_food",
     "sounds": [
-      "nullblank-kccustom:block/skillet/add_food1",
-      "nullblank-kccustom:block/skillet/add_food2"
+      "nullb-farmersdelight:block/skillet/add_food1",
+      "nullb-farmersdelight:block/skillet/add_food2"
     ]
   },
   "item.skillet.attack.strong": {
     "sounds": [
-      "nullblank-kccustom:block/skillet/attack_strong"
+      "nullb-farmersdelight:block/skillet/attack_strong"
     ]
   },
   "item.skillet.attack.weak": {
     "sounds": [
-      "nullblank-kccustom:block/skillet/attack_weak"
+      "nullb-farmersdelight:block/skillet/attack_weak"
     ]
   },
   "block.stove.crackle": {
-    "subtitle": "nullblank-kccustom.subtitles.stove.crackle",
+    "subtitle": "nullb-farmersdelight.subtitles.stove.crackle",
     "sounds": [
       {
         "name": "block.campfire.crackle",
@@ -56,7 +56,7 @@
     ]
   },
   "block.cabinet.open": {
-    "subtitle": "nullblank-kccustom.subtitles.cabinet.open",
+    "subtitle": "nullb-farmersdelight.subtitles.cabinet.open",
     "sounds": [
       {
         "name": "block.barrel.open",
@@ -65,7 +65,7 @@
     ]
   },
   "block.cabinet.close": {
-    "subtitle": "nullblank-kccustom.subtitles.cabinet.close",
+    "subtitle": "nullb-farmersdelight.subtitles.cabinet.close",
     "sounds": [
       {
         "name": "block.barrel.close",
@@ -74,7 +74,7 @@
     ]
   },
   "block.tomato_bush.pick_tomatoes": {
-    "subtitle": "nullblank-kccustom.subtitles.tomato.pick",
+    "subtitle": "nullb-farmersdelight.subtitles.tomato.pick",
     "sounds": [
       {
         "name": "block.sweet_berry_bush.pick_berries",
@@ -83,7 +83,7 @@
     ]
   },
   "entity.rotten_tomato.throw": {
-    "subtitle": "nullblank-kccustom.subtitles.rotten_tomato.throw",
+    "subtitle": "nullb-farmersdelight.subtitles.rotten_tomato.throw",
     "sounds": [
       {
         "name": "entity.snowball.throw",
@@ -92,7 +92,7 @@
     ]
   },
   "entity.rotten_tomato.hit": {
-    "subtitle": "nullblank-kccustom.subtitles.rotten_tomato.hit",
+    "subtitle": "nullb-farmersdelight.subtitles.rotten_tomato.hit",
     "sounds": [
       {
         "name": "entity.slime.attack",

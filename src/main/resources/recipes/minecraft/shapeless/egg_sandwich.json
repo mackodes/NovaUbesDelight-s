@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:egg_sandwich",
+  "result": "nullb-farmersdelight:egg_sandwich",
   "amount": 1,
   "ingredients": [
     {
@@ -8,7 +8,7 @@
       "amount": 1
     },
     {
-      "item": "nullblank-kccustom:fried_egg",
+      "item": "nullb-farmersdelight:fried_egg",
       "amount": 2
     }
   ]

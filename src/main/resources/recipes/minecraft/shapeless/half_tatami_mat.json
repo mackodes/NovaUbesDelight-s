@@ -1,10 +1,10 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:half_tatami_mat",
+  "result": "nullb-farmersdelight:half_tatami_mat",
   "amount": 2,
   "ingredients": [
     {
-      "item": "nullblank-kccustom:full_tatami_mat",
+      "item": "nullb-farmersdelight:full_tatami_mat",
       "amount": 1
     }
   ]

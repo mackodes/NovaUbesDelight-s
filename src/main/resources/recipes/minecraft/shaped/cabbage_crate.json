@@ -1,6 +1,6 @@
 {
   "category": "building",
-  "result": "nullblank-kccustom:cabbage_crate",
+  "result": "nullb-farmersdelight:cabbage_crate",
   "amount": 1,
   "shape": [
     "###",
@@ -8,6 +8,6 @@
     "###"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:cabbage"
+    "#": "nullb-farmersdelight:cabbage"
   }
 }

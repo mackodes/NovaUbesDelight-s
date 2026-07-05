@@ -1,0 +1,36 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:carrot",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:brown_mushroom",
+      "amount": 1
+    },
+    {
+      "item": "nullb-farmersdelight:raw_pasta",
+      "amount": 1
+    },
+    {
+      "item": [
+		"nullb-farmersdelight:cabbage",
+		"nullb-farmersdelight:cabbage_leaf"
+	  ],
+      "amount": 1
+    },
+    {
+      "item": [
+		"minecraft:beetroot",
+		"minecraft:carrot",
+		"nullb-farmersdelight:onion",
+		"minecraft:potato",
+		"nullb-farmersdelight:tomato"
+	  ],
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:vegetable_noodles"
+}

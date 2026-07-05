@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:stuffed_potato",
+  "result": "nullb-farmersdelight:stuffed_potato",
   "amount": 1,
   "ingredients": [
     {
@@ -10,14 +10,14 @@
     {
       "item": [
 		"minecraft:cooked_beef",
-		"nullblank-kccustom:beef_patty"
+		"nullb-farmersdelight:beef_patty"
 	  ],
       "amount": 1
     },
     {
       "item": [
 		"minecraft:milk_bucket",
-		"nullblank-kccustom:milk_bottle"
+		"nullb-farmersdelight:milk_bottle"
 	  ],
       "amount": 1
     }

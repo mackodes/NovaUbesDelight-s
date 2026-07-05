@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:cooked_cod_slice",
+  "result": "nullb-farmersdelight:cooked_cod_slice",
   "experience": 0.35,
   "time": 100,
   "input": [
-    "nullblank-kccustom:cod_slice"
+    "nullb-farmersdelight:cod_slice"
   ]
 }

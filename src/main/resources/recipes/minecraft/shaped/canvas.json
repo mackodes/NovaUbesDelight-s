@@ -1,12 +1,12 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:canvas",
+  "result": "nullb-farmersdelight:canvas",
   "amount": 1,
   "shape": [
     "##",
     "##"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:straw"
+    "#": "nullb-farmersdelight:straw"
   }
 }

@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:apple_pie",
+  "result": "nullb-farmersdelight:apple_pie",
   "amount": 1,
   "shape": [
     "###",
@@ -9,7 +9,7 @@
   ],
   "ingredients": {
     "#": "minecraft:wheat",
-    "O": "nullblank-kccustom:pie_crust",
+    "O": "nullb-farmersdelight:pie_crust",
     "a": "minecraft:apple",
     "x": "minecraft:sugar"
   }

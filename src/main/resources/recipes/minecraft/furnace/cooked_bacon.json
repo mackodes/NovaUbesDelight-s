@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:cooked_bacon",
+  "result": "nullb-farmersdelight:cooked_bacon",
   "experience": 0.35,
   "time": 200,
   "input": [
-    "nullblank-kccustom:bacon"
+    "nullb-farmersdelight:bacon"
   ]
 }

@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "down": "nullblank-kccustom:block/rice_bag_bottom",
-    "east": "nullblank-kccustom:block/rice_bag_side",
-    "north": "nullblank-kccustom:block/rice_bag_side_tied",
-    "particle": "nullblank-kccustom:block/rice_bag_top",
-    "south": "nullblank-kccustom:block/rice_bag_side_tied",
-    "up": "nullblank-kccustom:block/rice_bag_top",
-    "west": "nullblank-kccustom:block/rice_bag_side"
+    "down": "nullb-farmersdelight:block/rice_bag_bottom",
+    "east": "nullb-farmersdelight:block/rice_bag_side",
+    "north": "nullb-farmersdelight:block/rice_bag_side_tied",
+    "particle": "nullb-farmersdelight:block/rice_bag_top",
+    "south": "nullb-farmersdelight:block/rice_bag_side_tied",
+    "up": "nullb-farmersdelight:block/rice_bag_top",
+    "west": "nullb-farmersdelight:block/rice_bag_side"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "nullblank-kccustom:item/flint_knife"
+    "layer0": "nullb-farmersdelight:item/flint_knife"
   }
 }

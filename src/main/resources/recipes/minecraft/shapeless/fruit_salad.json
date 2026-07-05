@@ -1,6 +1,6 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:fruit_salad",
+  "result": "nullb-farmersdelight:fruit_salad",
   "amount": 1,
   "ingredients": [
     {
@@ -19,7 +19,7 @@
       "amount": 2
     },
     {
-      "item": "nullblank-kccustom:pumpkin_slice",
+      "item": "nullb-farmersdelight:pumpkin_slice",
       "amount": 1
     },
     {

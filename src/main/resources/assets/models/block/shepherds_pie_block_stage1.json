@@ -2,12 +2,12 @@
   "credit": "Made with Blockbench",
   "parent": "block/block",
   "textures": {
-    "particle": "nullblank-kccustom:block/shepherds_pie_top",
-    "top": "nullblank-kccustom:block/shepherds_pie_top",
-    "side": "nullblank-kccustom:block/shepherds_pie_side",
-    "tray_side": "nullblank-kccustom:block/tray_bottom",
-    "inner": "nullblank-kccustom:block/shepherds_pie_inner",
-    "tray_top": "nullblank-kccustom:block/tray_pie_leftover"
+    "particle": "nullb-farmersdelight:block/shepherds_pie_top",
+    "top": "nullb-farmersdelight:block/shepherds_pie_top",
+    "side": "nullb-farmersdelight:block/shepherds_pie_side",
+    "tray_side": "nullb-farmersdelight:block/tray_bottom",
+    "inner": "nullb-farmersdelight:block/shepherds_pie_inner",
+    "tray_top": "nullb-farmersdelight:block/tray_pie_leftover"
   },
   "elements": [
     {

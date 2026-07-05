@@ -1,12 +1,12 @@
 {
   "category": "misc",
-  "result": "nullblank-kccustom:apple_pie",
+  "result": "nullb-farmersdelight:apple_pie",
   "amount": 1,
   "shape": [
     "##",
     "##"
   ],
   "ingredients": {
-    "#": "nullblank-kccustom:apple_pie_slice"
+    "#": "nullb-farmersdelight:apple_pie_slice"
   }
 }

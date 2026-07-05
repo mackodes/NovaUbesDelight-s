@@ -2,12 +2,12 @@
   "credit": "Made with Blockbench",
   "ambientocclusion": false,
   "textures": {
-    "particle": "nullblank-kccustom:block/skillet_side",
-    "side": "nullblank-kccustom:block/skillet_side",
-    "top": "nullblank-kccustom:block/skillet_top",
-    "bottom": "nullblank-kccustom:block/skillet_bottom",
-    "tray_top": "nullblank-kccustom:block/cooking_pot_tray_top",
-    "tray_side": "nullblank-kccustom:block/cooking_pot_tray_side"
+    "particle": "nullb-farmersdelight:block/skillet_side",
+    "side": "nullb-farmersdelight:block/skillet_side",
+    "top": "nullb-farmersdelight:block/skillet_top",
+    "bottom": "nullb-farmersdelight:block/skillet_bottom",
+    "tray_top": "nullb-farmersdelight:block/cooking_pot_tray_top",
+    "tray_side": "nullb-farmersdelight:block/cooking_pot_tray_side"
   },
   "elements": [
     {

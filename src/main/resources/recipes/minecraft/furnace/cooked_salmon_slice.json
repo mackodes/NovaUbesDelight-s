@@ -1,9 +1,9 @@
 {
   "category": "food",
-  "result": "nullblank-kccustom:cooked_salmon_slice",
+  "result": "nullb-farmersdelight:cooked_salmon_slice",
   "experience": 0.35,
   "time": 200,
   "input": [
-    "nullblank-kccustom:salmon_slice"
+    "nullb-farmersdelight:salmon_slice"
   ]
 }

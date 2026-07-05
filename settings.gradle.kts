@@ -1,4 +1,4 @@
-rootProject.name = "nullblank-kccustom"
+rootProject.name = "nullb-farmersdelight"
 
 dependencyResolutionManagement {
     repositories {

@@ -1,0 +1,20 @@
+{
+  "type": "nullb-farmersdelight:cutting_board",
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:wild_rice"
+    }
+  ],
+  "result": [
+    {
+      "item": "nullb-farmersdelight:rice"
+    },
+    {
+      "chance": 0.5,
+      "item": "nullb-farmersdelight:straw"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}
