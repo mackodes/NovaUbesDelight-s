@@ -177,11 +177,11 @@ object Items {
     }
     // TODO Add drinks effects
     val MILK_BOTTLE = item("milk_bottle") {
-        behaviors(Consumable())
+        behaviors(Consumable(animation = ItemUseAnimation.DRINK, sound = SoundEventKeys.ENTITY_GENERIC_DRINK))
         maxStackSize(16)
     }
     val HOT_COCOA = item("hot_cocoa") {
-        behaviors(Consumable())
+        behaviors(Consumable(animation = ItemUseAnimation.DRINK, sound = SoundEventKeys.ENTITY_GENERIC_DRINK))
         maxStackSize(16)
     }
     val APPLE_CIDER = item("apple_cider") {
@@ -189,7 +189,7 @@ object Items {
         maxStackSize(16)
     }
     val MELON_JUICE = item("melon_juice") {
-        behaviors(Consumable())
+        behaviors(Consumable(animation = ItemUseAnimation.DRINK, sound = SoundEventKeys.ENTITY_GENERIC_DRINK))
         maxStackSize(16)
     }
     val TOMATO_SAUCE = item("tomato_sauce") {
