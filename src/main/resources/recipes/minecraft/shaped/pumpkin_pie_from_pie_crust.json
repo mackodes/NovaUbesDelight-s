@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": "minecraft:pumpkin_pie",
+  "amount": 1,
+  "shape": [
+    "cec",
+    "csc",
+    " O "
+  ],
+  "ingredients": {
+    "O": "nullb-farmersdelight:pie_crust",
+    "c": "nullb-farmersdelight:pumpkin_slice",
+    "e": "minecraft:egg",
+    "s": "minecraft:sugar"
+  }
+}

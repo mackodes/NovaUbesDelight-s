@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:mangrove_cabinet",
+  "amount": 1,
+  "shape": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "ingredients": {
+    "D": "minecraft:mangrove_trapdoor",
+    "_": "minecraft:mangrove_slab"
+  }
+}

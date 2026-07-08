@@ -7,7 +7,7 @@
     "sc"
   ],
   "ingredients": {
-    "c": "nullb-farmersdelight:canvas",
+    "c": "minecraft:string",
     "s": "nullb-farmersdelight:straw"
   }
 }

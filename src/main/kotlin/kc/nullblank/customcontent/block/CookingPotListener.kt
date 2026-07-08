@@ -94,7 +94,7 @@ object CookingPotListener : Listener {
     
     private fun updateSupport(pos: BlockPos, blockFace: BlockFace? = null) : CookingPotSupport{
         val isSuspended = !pos.add(0,1,0).block.isEmpty
-        val isTray = pos.below.block.isTag(Tags.TRAY_HEAT_SOURCE)
+        val isTray = pos.below.block.isTag(Tags.TRAY_HEAT_SOURCE) || pos.below.block.novaBlock == Blocks.STOVE
         
         if (isSuspended && isTray && blockFace != null) {
             return if (blockFace == BlockFace.DOWN) {

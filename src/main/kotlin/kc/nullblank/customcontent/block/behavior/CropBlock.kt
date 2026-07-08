@@ -1,6 +1,7 @@
 package kc.nullblank.customcontent.block.behavior
 
 import kc.nullblank.customcontent.block.BlockStateProperties
+import kc.nullblank.customcontent.registry.Blocks
 import org.bukkit.GameMode
 import org.bukkit.GameRule
 import org.bukkit.Material
@@ -19,9 +20,12 @@ import xyz.xenondevs.nova.context.intention.DefaultContextIntentions.BlockIntera
 import xyz.xenondevs.nova.context.param.DefaultContextParamTypes
 import xyz.xenondevs.nova.util.BlockUtils
 import xyz.xenondevs.nova.util.BlockUtils.updateBlockState
+import xyz.xenondevs.nova.util.novaBlock
 import xyz.xenondevs.nova.world.BlockPos
+import xyz.xenondevs.nova.world.block.NovaBlock
 import xyz.xenondevs.nova.world.block.behavior.BlockBehavior
 import xyz.xenondevs.nova.world.block.state.NovaBlockState
+import xyz.xenondevs.nova.world.format.WorldDataManager
 import xyz.xenondevs.nova.world.item.NovaItem
 import kotlin.random.Random
 
@@ -135,7 +139,7 @@ abstract class CropBlock : BlockBehavior {
     }
     
     override suspend fun canPlace(pos: BlockPos, state: NovaBlockState, ctx: Context<DefaultContextIntentions.BlockPlace>): Boolean {
-        return mayPlaceOn(pos.below, state) && pos.block.isEmpty
+        return mayPlaceOn(pos.below, state) && hasSufficientLight(pos) && pos.block.isEmpty
     }
     
     protected fun getMaxAge(state: NovaBlockState): Int {
@@ -183,12 +187,13 @@ abstract class CropBlock : BlockBehavior {
                 var individualSpeed = 0.0f
                 val adjacentBlockPos = belowBlockPos.add(xOffset, 0, zOffset)
                 val adjacentBlock = adjacentBlockPos.block
+                val isRichSoilFarmland = isNovaBlock(adjacentBlockPos, Blocks.RICH_SOIL_FARMLAND)
                 
                 // Check if block is farmland
-                if (adjacentBlock.type == Material.FARMLAND) {
-                    individualSpeed = 1.0f
+                if (adjacentBlock.type == Material.FARMLAND || isRichSoilFarmland) {
+                    individualSpeed = if (isRichSoilFarmland) 4.0f else 1.0f
                     val blockData = adjacentBlock.blockData
-                    if (blockData is Levelled && blockData.level > 0) {
+                    if (!isRichSoilFarmland && blockData is Levelled && blockData.level > 0) {
                         individualSpeed = 3.0f  // Moist farmland boosts growth
                     }
                 }
@@ -228,7 +233,7 @@ abstract class CropBlock : BlockBehavior {
         
         return growthSpeed
     }
-    
+
     protected open fun canSurvive(state: NovaBlockState, pos: BlockPos): Boolean {
         val blockBelow = pos.below
         return mayPlaceOn(blockBelow, state)
@@ -270,7 +275,11 @@ abstract class CropBlock : BlockBehavior {
     }
     
     protected open fun mayPlaceOn(pos: BlockPos, state: NovaBlockState): Boolean {
-        return pos.block.type == Material.FARMLAND && hasSufficientLight(pos)
+        return pos.block.type == Material.FARMLAND || isNovaBlock(pos, Blocks.RICH_SOIL_FARMLAND)
+    }
+
+    protected fun isNovaBlock(pos: BlockPos, block: NovaBlock): Boolean {
+        return WorldDataManager.getBlockState(pos)?.block == block || pos.block.novaBlock == block
     }
     
     protected fun simulateBinomialDrops(fortuneLevel: Int): Int {

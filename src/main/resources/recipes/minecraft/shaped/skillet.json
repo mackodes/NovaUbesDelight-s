@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:skillet",
+  "amount": 1,
+  "shape": [
+    " ##",
+    " ##",
+    "/  "
+  ],
+  "ingredients": {
+    "#": "minecraft:iron_ingot",
+    "/": "minecraft:brick"
+  }
+}

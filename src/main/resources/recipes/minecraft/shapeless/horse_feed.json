@@ -1,0 +1,22 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:horse_feed",
+  "amount": 1,
+  "ingredients": [
+    {
+      "item": [
+        "minecraft:hay_block",
+        "nullb-farmersdelight:rice_bale"
+      ],
+      "amount": 1
+    },
+    {
+      "item": "minecraft:apple",
+      "amount": 2
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "nullb-farmersdelight:block/bamboo_cabinet_front",
+    "side": "nullb-farmersdelight:block/bamboo_cabinet_side",
+    "top": "nullb-farmersdelight:block/bamboo_cabinet_top"
+  }
+}

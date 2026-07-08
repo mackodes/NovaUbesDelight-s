@@ -20,6 +20,16 @@ object Items {
         maxStackSize(1)
     }
     val CUTTING_BOARD = registerItem(Blocks.CUTTING_BOARD)
+    val STOVE = registerItem(Blocks.STOVE)
+    val SKILLET = item(Blocks.SKILLET, "skillet") {
+        behaviors(Tool(), Damageable(), Enchantable())
+        maxStackSize(1)
+        modelDefinition {
+            model = buildModel {
+                getModel("item/skillet")
+            }
+        }
+    }
     
     val CARROT_CRATE = registerItem(Blocks.CARROT_CRATE)
     val POTATO_CRATE = registerItem(Blocks.POTATO_CRATE)
@@ -30,7 +40,21 @@ object Items {
     val RICE_BALE = registerItem(Blocks.RICE_BALE)
     val RICE_BAG = registerItem(Blocks.RICE_BAG)
     val STRAW_BALE = registerItem(Blocks.STRAW_BALE)
-    
+    val WOODEN_BASKET = registerItem(Blocks.WOODEN_BASKET)
+    val BAMBOO_BASKET = registerItem(Blocks.BAMBOO_BASKET)
+
+    val OAK_CABINET = registerItem(Blocks.OAK_CABINET)
+    val SPRUCE_CABINET = registerItem(Blocks.SPRUCE_CABINET)
+    val BIRCH_CABINET = registerItem(Blocks.BIRCH_CABINET)
+    val JUNGLE_CABINET = registerItem(Blocks.JUNGLE_CABINET)
+    val ACACIA_CABINET = registerItem(Blocks.ACACIA_CABINET)
+    val DARK_OAK_CABINET = registerItem(Blocks.DARK_OAK_CABINET)
+    val MANGROVE_CABINET = registerItem(Blocks.MANGROVE_CABINET)
+    val CHERRY_CABINET = registerItem(Blocks.CHERRY_CABINET)
+    val BAMBOO_CABINET = registerItem(Blocks.BAMBOO_CABINET)
+    val CRIMSON_CABINET = registerItem(Blocks.CRIMSON_CABINET)
+    val WARPED_CABINET = registerItem(Blocks.WARPED_CABINET)
+
     val TATAMI = registerItem(Blocks.TATAMI)
     
     val FULL_TATAMI_MAT = item(Blocks.FULL_TATAMI_MAT_HEAD, "full_tatami_mat") {
@@ -47,9 +71,13 @@ object Items {
             }
         }
     }
-    val CANVAS_RUG = registerItem(Blocks.CANVAS_RUG)
     
     val MUDDY_FARMLAND = registerItem(Blocks.MUDDY_FARMLAND)
+    val ORGANIC_COMPOST = registerItem(Blocks.ORGANIC_COMPOST)
+    val RICH_SOIL = registerItem(Blocks.RICH_SOIL)
+    val RICH_SOIL_FARMLAND = registerItem(Blocks.RICH_SOIL_FARMLAND)
+    val BROWN_MUSHROOM_COLONY = registerItem(Blocks.BROWN_MUSHROOM_COLONY)
+    val RED_MUSHROOM_COLONY = registerItem(Blocks.RED_MUSHROOM_COLONY)
     
     val FLINT_KNIFE = item("flint_knife") {
         behaviors(Tool(), Damageable(), Enchantable())
@@ -73,7 +101,6 @@ object Items {
     }
     
     val STRAW = registerItem("straw")
-    val CANVAS = registerItem("canvas")
     val TREE_BARK = registerItem("tree_bark")
     
     val SANDY_SHRUB = item(Blocks.SANDY_SHRUB) {
@@ -169,7 +196,9 @@ object Items {
             }
         }
     }
-    val ROTTEN_TOMATO = registerItem("rotten_tomato")
+    val ROTTEN_TOMATO = item("rotten_tomato") {
+        maxStackSize(16)
+    }
     val FRIED_EGG = item("fried_egg") {
         behaviors(Consumable())
     }
@@ -281,6 +310,9 @@ object Items {
     val APPLE_PIE_SLICE = item("apple_pie_slice") {
         behaviors(Consumable())
     }
+    val PUMPKIN_PIE_SLICE = item("pumpkin_pie_slice") {
+        behaviors(Consumable())
+    }
     val SWEET_BERRY_CHEESECAKE_SLICE = item("sweet_berry_cheesecake_slice") {
         behaviors(Consumable())
     }
@@ -301,6 +333,10 @@ object Items {
         maxStackSize(16)
     }
     val FRUIT_SALAD = item("fruit_salad") {
+        behaviors(Consumable())
+        maxStackSize(16)
+    }
+    val GLEAMING_SALAD = item("gleaming_salad") {
         behaviors(Consumable())
         maxStackSize(16)
     }
@@ -358,6 +394,10 @@ object Items {
         maxStackSize(16)
     }
     val BONE_BROTH = item("bone_broth") {
+        behaviors(Consumable())
+        maxStackSize(16)
+    }
+    val ONION_SOUP = item("onion_soup") {
         behaviors(Consumable())
         maxStackSize(16)
     }
@@ -491,8 +531,19 @@ object Items {
             }
         }
     }
+    val GLEAMING_SALAD_BLOCK = item(Blocks.GLEAMING_SALAD_BLOCK,"gleaming_salad_block") {
+        maxStackSize(16)
+        modelDefinition {
+            model = buildModel {
+                createLayeredModel("item/gleaming_salad_block")
+            }
+        }
+    }
     val DOG_FOOD = item("dog_food") {
         behaviors(Consumable())
+        maxStackSize(16)
+    }
+    val HORSE_FEED = item("horse_feed") {
         maxStackSize(16)
     }
     

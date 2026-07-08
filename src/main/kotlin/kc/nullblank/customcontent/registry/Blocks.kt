@@ -7,12 +7,20 @@ import kc.nullblank.customcontent.block.CookingPotSupport
 import kc.nullblank.customcontent.block.ScopedBlockStateProperties
 import kc.nullblank.customcontent.block.ScopedBlockStateProperties.PAIRED
 import kc.nullblank.customcontent.block.behavior.Ageable
+import kc.nullblank.customcontent.block.behavior.CabinetBlock
 import kc.nullblank.customcontent.block.behavior.CookingPotBehavior
 import kc.nullblank.customcontent.block.behavior.CuttingBoard
+import kc.nullblank.customcontent.block.behavior.MushroomColony
 import kc.nullblank.customcontent.block.behavior.MuddyFarmland
+import kc.nullblank.customcontent.block.behavior.OrganicCompost
 import kc.nullblank.customcontent.block.behavior.PairedBlock
+import kc.nullblank.customcontent.block.behavior.RichSoil
+import kc.nullblank.customcontent.block.behavior.RichSoilFarmland
+import kc.nullblank.customcontent.block.behavior.SkilletBlock
+import kc.nullblank.customcontent.block.behavior.StoveBlock
 import kc.nullblank.customcontent.block.behavior.TatamiMatFoot
 import kc.nullblank.customcontent.block.behavior.TatamiMatHead
+import kc.nullblank.customcontent.block.behavior.feastblock.GleamingSaladBlock
 import kc.nullblank.customcontent.block.behavior.crop.CabbageCrop
 import kc.nullblank.customcontent.block.behavior.crop.OnionCrop
 import kc.nullblank.customcontent.block.behavior.crop.RiceCrop
@@ -33,7 +41,9 @@ import kc.nullblank.customcontent.block.behavior.wildcrop.WildOnions
 import kc.nullblank.customcontent.block.behavior.wildcrop.WildPotatoes
 import kc.nullblank.customcontent.block.behavior.wildcrop.WildRice
 import kc.nullblank.customcontent.block.behavior.wildcrop.WildTomatoes
+import kc.nullblank.customcontent.tileentity.Cabinet
 import kc.nullblank.customcontent.tileentity.CookingPot
+import kc.nullblank.customcontent.tileentity.Skillet
 import org.bukkit.Material
 import org.bukkit.block.BlockFace
 import xyz.xenondevs.nova.initialize.Init
@@ -65,6 +75,9 @@ object Blocks {
     private val CRATE = Breakable(2.0, setOf(VanillaToolCategories.AXE), VanillaToolTiers.WOOD, false, Material.OAK_PLANKS)
     private val LIGHT_METAL = Breakable(0.5, setOf(VanillaToolCategories.PICKAXE), VanillaToolTiers.WOOD, false, Material.CAULDRON)
     private val SPRUCE_PLANK = Breakable(0.5, setOf(VanillaToolCategories.AXE), VanillaToolTiers.WOOD, false, Material.SPRUCE_PLANKS)
+    private val IRON = Breakable(3.5, setOf(VanillaToolCategories.PICKAXE), VanillaToolTiers.WOOD, false, Material.IRON_BLOCK)
+    private val SOIL = Breakable(0.5, setOf(VanillaToolCategories.SHOVEL), VanillaToolTiers.WOOD, false, Material.DIRT)
+    private val SOFT_PLANT = Breakable(0.0, emptySet(), null, false, Material.BROWN_MUSHROOM)
     
     val COOKING_POT = tileEntity("cooking_pot", ::CookingPot) {
         behaviors(
@@ -77,7 +90,7 @@ object Blocks {
         )
         tickrate(20)
         stateProperties(FACING_HORIZONTAL, ScopedBlockStateProperties.SUPPORT, ScopedBlockStateProperties.HEATED)
-        stateBacked(BackingStateCategory.LEAVES) {
+        entityBacked {
             val support = getPropertyValueOrThrow(BlockStateProperties.SUPPORT)
             when (support) {
                 CookingPotSupport.HANDLE -> getModel("block/cooking_pot_handle").rotated()
@@ -95,6 +108,27 @@ object Blocks {
         )
         stateProperties(FACING_HORIZONTAL)
         stateBacked(BackingStateCategory.TRIPWIRE_ATTACHED) { defaultModel.rotated() }
+    }
+
+    val STOVE = block("stove") {
+        behaviors(IRON, BlockDrops, BlockSounds(SoundGroup.LANTERN), StoveBlock)
+        stateProperties(FACING_HORIZONTAL, ScopedBlockStateProperties.LIT)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+            if (getPropertyValueOrThrow(BlockStateProperties.LIT)) {
+                getModel("block/stove_on").rotated()
+            } else {
+                getModel("block/stove").rotated()
+            }
+        }
+    }
+
+    val SKILLET = tileEntity("skillet", ::Skillet) {
+        behaviors(TileEntityLimited, SkilletBlock, TileEntityDrops, TileEntityInteractive, LIGHT_METAL, BlockSounds(SoundGroup.LANTERN))
+        tickrate(Skillet.TICK_INTERVAL)
+        stateProperties(FACING_HORIZONTAL)
+        stateBacked(BackingStateCategory.TRIPWIRE_ATTACHED, BackingStateCategory.TRIPWIRE_UNATTACHED) {
+            getModel("block/skillet").rotated()
+        }
     }
     
     val CARROT_CRATE = nonInteractiveBlock("carrot_crate") { behaviors(CRATE, BlockDrops, BlockSounds(SoundGroup.WOOD)) }
@@ -118,7 +152,32 @@ object Blocks {
             defaultModel.rotated()
         }
     }
-    
+
+    val WOODEN_BASKET = basketBlock("wooden_basket")
+
+    val BAMBOO_BASKET = basketBlock("bamboo_basket")
+
+    val OAK_CABINET = cabinetBlock("oak_cabinet", SoundGroup.WOOD)
+    val SPRUCE_CABINET = cabinetBlock("spruce_cabinet", SoundGroup.WOOD)
+    val BIRCH_CABINET = cabinetBlock("birch_cabinet", SoundGroup.WOOD)
+    val JUNGLE_CABINET = cabinetBlock("jungle_cabinet", SoundGroup.WOOD)
+    val ACACIA_CABINET = cabinetBlock("acacia_cabinet", SoundGroup.WOOD)
+    val DARK_OAK_CABINET = cabinetBlock("dark_oak_cabinet", SoundGroup.WOOD)
+    val MANGROVE_CABINET = cabinetBlock("mangrove_cabinet", SoundGroup.WOOD)
+    val CHERRY_CABINET = cabinetBlock("cherry_cabinet", SoundGroup.WOOD)
+    val BAMBOO_CABINET = cabinetBlock("bamboo_cabinet", SoundGroup.WOOD)
+    val CRIMSON_CABINET = cabinetBlock("crimson_cabinet", SoundGroup.WOOD)
+    val WARPED_CABINET = cabinetBlock("warped_cabinet", SoundGroup.WOOD)
+
+    private fun basketBlock(name: String): NovaBlock = tileEntity(name, ::Cabinet) {
+        behaviors(TileEntityLimited, CabinetBlock, TileEntityDrops, TileEntityInteractive, SPRUCE_PLANK, BlockSounds(SoundGroup.WOOD))
+        tickrate(0)
+        stateProperties(FACING_HORIZONTAL)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+            getModel("block/$name").rotated()
+        }
+    }
+
     val TATAMI = block("tatami") {
         behaviors(PairedBlock, BAG, BlockDrops, BlockSounds(SoundGroup.WOOL))
         stateProperties(FACING_CARTESIAN, PAIRED)
@@ -170,14 +229,29 @@ object Blocks {
         }
     }
     
-    val CANVAS_RUG = block("canvas_rug") {
-        behaviors(BAG, BlockDrops, BlockSounds(SoundGroup.WOOL))
-        stateBacked(BackingStateCategory.TRIPWIRE_ATTACHED, BackingStateCategory.TRIPWIRE_UNATTACHED)
-    }
-    
     val MUDDY_FARMLAND = block("muddy_farmland") {
         behaviors(MUD, BlockSounds(SoundGroup.MUD), MuddyFarmland)
-        stateBacked(BackingStateCategory.LEAVES, BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK)
+    }
+
+    val ORGANIC_COMPOST = block("organic_compost") {
+        behaviors(SOIL, BlockDrops, BlockSounds(SoundGroup.MUD), OrganicCompost)
+        stateProperties(ScopedBlockStateProperties.COMPOSTING)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+            getModel("block/organic_compost_${getPropertyValueOrThrow(BlockStateProperties.COMPOSTING)}")
+        }
+    }
+
+    val RICH_SOIL = block("rich_soil") {
+        behaviors(SOIL, BlockDrops, BlockSounds(SoundGroup.MUD), RichSoil)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK)
+    }
+
+    val RICH_SOIL_FARMLAND = block("rich_soil_farmland") {
+        behaviors(SOIL, BlockSounds(SoundGroup.MUD), RichSoilFarmland)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+            getModel("block/rich_soil_farmland_moist")
+        }
     }
     
     val SANDY_SHRUB = plantBlock("sandy_shrub") { behaviors(SandyShrub(), CROP, BlockSounds(SoundGroup.GRASS))}
@@ -189,8 +263,8 @@ object Blocks {
     val WILD_BEETROOTS = plantBlock("wild_beetroots") { behaviors(WildBeetroots(), CROP, BlockSounds(SoundGroup.GRASS))}
     val WILD_RICE = plantBlock("wild_rice") { behaviors(WildRice(), CROP, BlockSounds(SoundGroup.GRASS))}
     
-    // val BROWN_MUSHROOM_COLONY = cropBlock("brown_mushroom_colony", TomatoCrop, 3)
-    // val RED_MUSHROOM_COLONY = cropBlock("red_mushroom_colony", TomatoCrop, 3)
+    val BROWN_MUSHROOM_COLONY = mushroomColonyBlock("brown_mushroom_colony", Material.BROWN_MUSHROOM)
+    val RED_MUSHROOM_COLONY = mushroomColonyBlock("red_mushroom_colony", Material.RED_MUSHROOM)
     val CABBAGES_CROP = cropBlock("cabbages", CabbageCrop, 7)
     val TOMATOES_CROP = cropBlock("tomatoes", TomatoCrop, 7,3)
     val ONION_CROP = cropBlock("onions", OnionCrop, 3)
@@ -205,6 +279,7 @@ object Blocks {
     val HONEY_GLAZED_HAM_BLOCK = feastBlock("honey_glazed_ham_block", HoneyGlazedHamBlock, true)
     val SHEPHERDS_PIE_BLOCK = feastBlock("shepherds_pie_block", ShepherdsPieBlock, true)
     val RICE_ROLL_MEDLEY_BLOCK = feastBlock("rice_roll_medley_block", RiceRollMedleyBlock, true, 8)
+    val GLEAMING_SALAD_BLOCK = feastBlock("gleaming_salad_block", GleamingSaladBlock, true)
     
     
     private fun nonInteractiveBlock(
@@ -221,6 +296,25 @@ object Blocks {
     ): NovaBlock = block(name) {
         block()
         stateBacked(BackingStateCategory.TRIPWIRE_UNATTACHED, BackingStateCategory.TRIPWIRE_ATTACHED)
+    }
+
+    private fun cabinetBlock(name: String, soundGroup: SoundGroup): NovaBlock = tileEntity(name, ::Cabinet) {
+        behaviors(TileEntityLimited, CabinetBlock, TileEntityDrops, TileEntityInteractive, CRATE, BlockSounds(soundGroup))
+        tickrate(0)
+        stateProperties(FACING_HORIZONTAL, ScopedBlockStateProperties.OPEN)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+            val suffix = if (getPropertyValueOrThrow(BlockStateProperties.OPEN)) "_open" else ""
+            getModel("block/$name$suffix").rotated()
+        }
+    }
+
+    private fun mushroomColonyBlock(name: String, mushroom: Material): NovaBlock = block(name) {
+        behaviors(SOFT_PLANT, Ageable(3), MushroomColony(mushroom), BlockSounds(SoundGroup.GRASS))
+        stateProperties(ScopedBlockStateProperties.AGE, ScopedBlockStateProperties.BUDDING_AGE, ScopedBlockStateProperties.MAX_AGE)
+        stateBacked(BackingStateCategory.TRIPWIRE_UNATTACHED, BackingStateCategory.TRIPWIRE_ATTACHED) {
+            val age = getPropertyValueOrThrow(BlockStateProperties.AGE).coerceAtMost(3)
+            getModel("block/${name}_stage$age")
+        }
     }
     
     private fun cropBlock(

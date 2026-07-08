@@ -1,11 +1,13 @@
 package kc.nullblank.customcontent.block.behavior.crop
 
 import kc.nullblank.customcontent.block.behavior.BerryBlock
+import kc.nullblank.customcontent.registry.Blocks
 import kc.nullblank.customcontent.registry.Items
 import org.bukkit.GameRule
 import org.bukkit.Material
 import org.bukkit.block.BlockFace
 import org.bukkit.block.data.Levelled
+import xyz.xenondevs.nova.util.novaBlock
 import xyz.xenondevs.nova.world.BlockPos
 import xyz.xenondevs.nova.world.block.state.NovaBlockState
 import xyz.xenondevs.nova.world.item.NovaItem
@@ -37,7 +39,7 @@ object TomatoCrop : BerryBlock() {
     }
     
     override fun mayPlaceOn(pos: BlockPos, state: NovaBlockState): Boolean {
-        return pos.block.type == Material.FARMLAND && hasSufficientLight(pos)
+        return pos.block.type == Material.FARMLAND || isNovaBlock(pos, Blocks.RICH_SOIL_FARMLAND)
     }
     
     override fun handleRandomTick(pos: BlockPos, state: NovaBlockState) {
@@ -71,12 +73,13 @@ object TomatoCrop : BerryBlock() {
                 var individualSpeed = 0.0f
                 val adjacentBlockPos = belowBlockPos.add(xOffset, 0, zOffset)
                 val adjacentBlock = adjacentBlockPos.block
+                val isRichSoilFarmland = isNovaBlock(adjacentBlockPos, Blocks.RICH_SOIL_FARMLAND)
                 
                 // Check if block is farmland
-                if (adjacentBlock.type == Material.FARMLAND) {
-                    individualSpeed = 1.0f
+                if (adjacentBlock.type == Material.FARMLAND || isRichSoilFarmland) {
+                    individualSpeed = if (isRichSoilFarmland) 4.0f else 1.0f
                     val blockData = adjacentBlock.blockData
-                    if (blockData is Levelled && blockData.level > 0) {
+                    if (!isRichSoilFarmland && blockData is Levelled && blockData.level > 0) {
                         individualSpeed = 3.0f  // Moist farmland boosts growth
                     }
                 }

@@ -14,6 +14,9 @@ object BlockStateProperties {
     val PAIRED = BooleanProperty(Key.key("nullb-farmersdelight", "paired"))
     val BITES = IntProperty(Key.key("nullb-farmersdelight", "bites"))
     val SERVINGS = IntProperty(Key.key("nullb-farmersdelight", "servings"))
+    val COMPOSTING = IntProperty(Key.key("nullb-farmersdelight", "composting"))
+    val LIT = BooleanProperty(Key.key("nullb-farmersdelight", "lit"))
+    val OPEN = BooleanProperty(Key.key("nullb-farmersdelight", "open"))
 }
 
 object ScopedBlockStateProperties {
@@ -25,4 +28,7 @@ object ScopedBlockStateProperties {
     val PAIRED = BlockStateProperties.PAIRED.scope(false, true)
     val BITES = BlockStateProperties.BITES.scope(0..3)
     val SERVINGS = BlockStateProperties.SERVINGS.scope(0..8)
+    val COMPOSTING = BlockStateProperties.COMPOSTING.scope(0..7)
+    val LIT = BlockStateProperties.LIT.scope(false, true)
+    val OPEN = BlockStateProperties.OPEN.scope(false, true)
 }

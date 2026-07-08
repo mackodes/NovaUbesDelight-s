@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:acacia_cabinet",
+  "amount": 1,
+  "shape": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "ingredients": {
+    "D": "minecraft:acacia_trapdoor",
+    "_": "minecraft:acacia_slab"
+  }
+}

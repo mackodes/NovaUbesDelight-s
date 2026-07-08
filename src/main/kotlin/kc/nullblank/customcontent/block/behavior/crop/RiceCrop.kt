@@ -32,7 +32,7 @@ object RiceCrop : BerryBlock() {
     
     
     override fun mayPlaceOn(pos: BlockPos, state: NovaBlockState): Boolean {
-        return pos.block.novaBlock == Blocks.MUDDY_FARMLAND && hasSufficientLight(pos)
+        return isNovaBlock(pos, Blocks.MUDDY_FARMLAND)
         
     }
     
@@ -67,12 +67,13 @@ object RiceCrop : BerryBlock() {
                 var individualSpeed = 0.0f
                 val adjacentBlockPos = belowBlockPos.add(xOffset, 0, zOffset)
                 val adjacentBlock = adjacentBlockPos.block
+                val isMuddyFarmland = isNovaBlock(adjacentBlockPos, Blocks.MUDDY_FARMLAND)
                 
                 // Check if block is farmland
-                if (adjacentBlock.type == Material.FARMLAND) {
-                    individualSpeed = 1.0f
+                if (adjacentBlock.type == Material.FARMLAND || isMuddyFarmland) {
+                    individualSpeed = if (isMuddyFarmland) 3.0f else 1.0f
                     val blockData = adjacentBlock.blockData
-                    if (blockData is Levelled && blockData.level > 0) {
+                    if (!isMuddyFarmland && blockData is Levelled && blockData.level > 0) {
                         individualSpeed = 3.0f  // Moist farmland boosts growth
                     }
                 }

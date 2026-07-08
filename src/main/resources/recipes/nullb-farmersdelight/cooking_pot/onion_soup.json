@@ -1,0 +1,22 @@
+{
+  "time": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "nullb-farmersdelight:onion",
+      "amount": 2
+    },
+    {
+      "item": "minecraft:bread",
+      "amount": 1
+    },
+    {
+      "item": [
+        "minecraft:milk_bucket",
+        "nullb-farmersdelight:milk_bottle"
+      ],
+      "amount": 1
+    }
+  ],
+  "result": "nullb-farmersdelight:onion_soup"
+}

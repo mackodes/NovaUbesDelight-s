@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:cherry_cabinet",
+  "amount": 1,
+  "shape": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "ingredients": {
+    "D": "minecraft:cherry_trapdoor",
+    "_": "minecraft:cherry_slab"
+  }
+}

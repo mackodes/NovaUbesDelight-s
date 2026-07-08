@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "nullb-farmersdelight:block/warped_cabinet_front",
+    "side": "nullb-farmersdelight:block/warped_cabinet_side",
+    "top": "nullb-farmersdelight:block/warped_cabinet_top"
+  }
+}

@@ -10,6 +10,7 @@ import org.bukkit.Material
 import org.bukkit.inventory.RecipeChoice
 import xyz.xenondevs.invui.gui.Gui
 import xyz.xenondevs.invui.item.Item
+import xyz.xenondevs.invui.item.ItemProvider
 import xyz.xenondevs.nova.ui.menu.explorer.recipes.createRecipeChoiceItem
 import xyz.xenondevs.nova.ui.menu.explorer.recipes.group.RecipeGroup
 import xyz.xenondevs.nova.util.item.toItemStack
@@ -17,7 +18,8 @@ import xyz.xenondevs.nova.world.item.DefaultGuiItems
 
 object CookingPotRecipeGroup : RecipeGroup<CookingPotRecipe>() {
     override val priority = 4
-    override val icon = Items.COOKING_POT.clientsideProvider
+    override val icon: ItemProvider
+        get() = Items.COOKING_POT.clientsideProvider
     override val texture = GuiTextures.COOKING_POT_RECIPE
     
     private fun getSafeRecipeChoice(inputs: List<RecipeChoice>, index: Int) : Item {

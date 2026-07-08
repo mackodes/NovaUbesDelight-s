@@ -7,6 +7,7 @@ import org.bukkit.inventory.ItemStack
 import xyz.xenondevs.commons.collections.mapToArray
 import xyz.xenondevs.invui.gui.Gui
 import xyz.xenondevs.invui.item.Item
+import xyz.xenondevs.invui.item.ItemProvider
 import xyz.xenondevs.invui.item.ItemWrapper
 import xyz.xenondevs.nova.ui.menu.explorer.recipes.createRecipeChoiceItem
 import xyz.xenondevs.nova.ui.menu.explorer.recipes.group.RecipeGroup
@@ -14,7 +15,8 @@ import xyz.xenondevs.nova.util.item.toItemStack
 
 object CuttingBoardRecipeGroup : RecipeGroup<CuttingBoardRecipe>() {
     override val priority = 4
-    override val icon = Items.CUTTING_BOARD.clientsideProvider
+    override val icon: ItemProvider
+        get() = Items.CUTTING_BOARD.clientsideProvider
     override val texture = GuiTextures.CUTTING_BOARD_RECIPE
     
     override fun createGui(recipe: CuttingBoardRecipe): Gui {

@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:warped_cabinet",
+  "amount": 1,
+  "shape": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "ingredients": {
+    "D": "minecraft:warped_trapdoor",
+    "_": "minecraft:warped_slab"
+  }
+}

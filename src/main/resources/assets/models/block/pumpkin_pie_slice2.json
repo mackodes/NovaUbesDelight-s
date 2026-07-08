@@ -1,0 +1,9 @@
+{
+  "parent": "nullb-farmersdelight:block/template_pie_slice2",
+  "textures": {
+    "bottom": "nullb-farmersdelight:block/pie_bottom",
+    "inner": "nullb-farmersdelight:block/pumpkin_pie_inner",
+    "side": "nullb-farmersdelight:block/pie_side",
+    "top": "nullb-farmersdelight:block/pumpkin_pie_top"
+  }
+}

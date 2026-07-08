@@ -12,8 +12,6 @@
   "block.nullb-farmersdelight.dark_oak_cabinet": "Donkereiken Kastje",
   "block.nullb-farmersdelight.crimson_cabinet": "Karmijnrode Kastje",
   "block.nullb-farmersdelight.warped_cabinet": "Warblauwe Kastje",
-  "block.nullb-farmersdelight.rope": "Touw",
-  "block.nullb-farmersdelight.safety_net": "Veiligheidsnet",
   "block.nullb-farmersdelight.canvas_rug": "Canvas Tapijt",
   "block.nullb-farmersdelight.tatami": "Tatami Blok",
   "block.nullb-farmersdelight.full_tatami_mat": "Volledige Tatami Mat",
@@ -258,7 +256,7 @@
   "nullb-farmersdelight.block.cutting_board.invalid_item": "Dit lijkt me niet te snijden...",
   "nullb-farmersdelight.block.cutting_board.invalid_tool": "Misschien met een andere tool...",
   "nullb-farmersdelight.block.skillet.invalid_item": "Dit kan niet gekookt worden...",
-  "nullb-farmersdelight.item.skillet.how_to_cook": "Gebruik je andere hand om ingrediënten vast te houden!",
+  "nullb-farmersdelight.item.skillet.how_to_cook": "Gebruik je andere hand om ingrediÃ«nten vast te houden!",
 
   "death.attack.nullb-farmersdelight.stove": "%1$s was tot in de perfectie gegrild",
   "death.attack.nullb-farmersdelight.stove.player": "%1$s werd op de grill gegooid door Chef %2$s",

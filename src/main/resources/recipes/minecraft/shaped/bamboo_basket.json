@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:bamboo_basket",
+  "amount": 1,
+  "shape": [
+    "/ /",
+    "# #",
+    "/#/"
+  ],
+  "ingredients": {
+    "#": "nullb-farmersdelight:straw",
+    "/": "minecraft:bamboo"
+  }
+}

@@ -9,8 +9,9 @@ import kc.nullblank.customcontent.recipe.cuttingboard.CuttingBoardRecipeDeserial
 import kc.nullblank.customcontent.recipe.cuttingboard.CuttingBoardRecipeGroup
 import xyz.xenondevs.nova.initialize.Init
 import xyz.xenondevs.nova.initialize.InitStage
+import xyz.xenondevs.nova.world.item.recipe.RecipeManager
 
-@Init(stage = InitStage.POST_WORLD)
+@Init(stage = InitStage.POST_WORLD, runBefore = [RecipeManager::class])
 object RecipeTypes {
     val COOKING_POT = registerRecipeType("cooking_pot", CookingPotRecipe::class, CookingPotRecipeGroup, CookingPotRecipeDeserializer)
     val CUTTING_BOARD = registerRecipeType("cutting_board", CuttingBoardRecipe::class, CuttingBoardRecipeGroup, CuttingBoardRecipeDeserializer)

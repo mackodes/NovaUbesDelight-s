@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": "nullb-farmersdelight:organic_compost",
+  "amount": 1,
+  "shape": [
+    "SFS",
+    "FDF",
+    "SBS"
+  ],
+  "ingredients": {
+    "S": "nullb-farmersdelight:straw",
+    "F": "minecraft:rotten_flesh",
+    "D": "minecraft:dirt",
+    "B": "minecraft:bone_meal"
+  }
+}

@@ -1,5 +1,5 @@
 group = "kc.nullblank"
-version = "1.0"
+version = "1.2-unstable"
 
 plugins {
     alias(libs.plugins.kotlin)
@@ -25,6 +25,10 @@ addon {
     val outDir = project.findProperty("outDir")
     if (outDir is String)
         destination = File(outDir)
+}
+
+tasks.named("build") {
+    dependsOn("addonJar")
 }
 
 java {

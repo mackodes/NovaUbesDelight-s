@@ -1,0 +1,14 @@
+{
+  "category": "misc",
+  "result": "nullb-farmersdelight:bamboo_cabinet",
+  "amount": 1,
+  "shape": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "ingredients": {
+    "D": "minecraft:bamboo_trapdoor",
+    "_": "minecraft:bamboo_slab"
+  }
+}

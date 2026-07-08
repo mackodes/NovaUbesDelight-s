@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "nullb-farmersdelight:block/stove_bottom",
+    "front": "nullb-farmersdelight:block/stove_front_on",
+    "side": "nullb-farmersdelight:block/stove_side",
+    "top": "nullb-farmersdelight:block/stove_top_on"
+  }
+}

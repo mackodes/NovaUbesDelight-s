@@ -1,0 +1,9 @@
+{
+  "parent": "nullb-farmersdelight:block/template_basket",
+  "textures": {
+    "bottom": "nullb-farmersdelight:block/wooden_basket_bottom",
+    "handle": "nullb-farmersdelight:block/wooden_basket_handle",
+    "side": "nullb-farmersdelight:block/wooden_basket_side",
+    "top": "nullb-farmersdelight:block/wooden_basket_top"
+  }
+}
