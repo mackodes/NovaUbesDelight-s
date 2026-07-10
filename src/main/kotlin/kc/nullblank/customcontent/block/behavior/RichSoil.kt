@@ -17,7 +17,6 @@ import xyz.xenondevs.nova.context.intention.DefaultContextIntentions.BlockIntera
 import xyz.xenondevs.nova.context.param.DefaultContextParamTypes
 import xyz.xenondevs.nova.util.BlockUtils
 import xyz.xenondevs.nova.util.BlockUtils.updateBlockState
-import xyz.xenondevs.nova.util.damageToolBreakBlock
 import xyz.xenondevs.nova.util.item.toItemStack
 import xyz.xenondevs.nova.util.novaBlock
 import xyz.xenondevs.nova.world.BlockPos
@@ -46,7 +45,7 @@ object RichSoil : BlockBehavior {
         pos.world.playSound(pos.location, Sound.ITEM_HOE_TILL, SoundCategory.BLOCKS, 1.0f, 1.0f)
 
         if (player.gameMode != GameMode.CREATIVE && tool.itemMeta is Damageable) {
-            player.damageToolBreakBlock()
+            tool.damage(1, player)
         }
         player.swingHand(ctx[DefaultContextParamTypes.INTERACTION_HAND] ?: EquipmentSlot.HAND)
         return true

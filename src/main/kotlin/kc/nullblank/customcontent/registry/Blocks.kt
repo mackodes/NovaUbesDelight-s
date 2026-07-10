@@ -237,19 +237,19 @@ object Blocks {
     val ORGANIC_COMPOST = block("organic_compost") {
         behaviors(SOIL, BlockDrops, BlockSounds(SoundGroup.MUD), OrganicCompost)
         stateProperties(ScopedBlockStateProperties.COMPOSTING)
-        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK) {
             getModel("block/organic_compost_${getPropertyValueOrThrow(BlockStateProperties.COMPOSTING)}")
         }
     }
 
     val RICH_SOIL = block("rich_soil") {
         behaviors(SOIL, BlockDrops, BlockSounds(SoundGroup.MUD), RichSoil)
-        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK)
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK)
     }
 
     val RICH_SOIL_FARMLAND = block("rich_soil_farmland") {
         behaviors(SOIL, BlockSounds(SoundGroup.MUD), RichSoilFarmland)
-        stateBacked(BackingStateCategory.MUSHROOM_BLOCK, BackingStateCategory.NOTE_BLOCK) {
+        stateBacked(BackingStateCategory.MUSHROOM_BLOCK) {
             getModel("block/rich_soil_farmland_moist")
         }
     }
