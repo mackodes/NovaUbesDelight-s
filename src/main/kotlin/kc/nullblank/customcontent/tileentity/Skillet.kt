@@ -77,7 +77,6 @@ class Skillet(
     }
 
     override fun handleBreak(ctx: Context<DefaultContextIntentions.BlockBreak>) {
-        retrieveItem()
         removeDisplay()
         super.handleBreak(ctx)
     }
